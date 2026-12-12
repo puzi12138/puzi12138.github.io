@@ -2,14 +2,14 @@
 
 **English** · [简体中文](README.zh-CN.md)
 
-[Walk down Moon Bay Street](https://puzi12138.github.io/) · [Visit after dark](https://puzi12138.github.io/?time=night) · [Open the bookshop](https://puzi12138.github.io/?shop=book)
+[Walk down Moon Bay Street](https://puzi12138.github.io/) · [Visit after dark](https://puzi12138.github.io/?time=night) · [Start by the bookshop](https://puzi12138.github.io/?shop=book)
 
 A small pixel town by the river. The soup is hot, the cat has claimed a stool, and there’s a puzzle in the red mailbox.
 
 ## Take a walk
 
-- Choose the food stall or the bookshop. The light follows your local clock, or you can pick dawn, day, dusk, or night.
-- Try the three windows below the contribution calendar. The telescope opens my mathematics catalog, the computers show recent pull requests, and the mailbox holds a puzzle.
+- The whole waterfront is one continuous scene. On a narrow screen, swipe or use the arrows to walk along the river. The light follows your local clock, or you can choose dawn, day, dusk, or night.
+- The telescope opens my mathematics catalog. Tap the soup pot to see my contribution calendar and streaks, the computer for recent pull requests, and the red mailbox for a puzzle. The cat likes attention, too.
 - Search **Projects** in English or Chinese. The language switch also changes the links to the project introductions.
 - Use Tab and Enter to explore, left and right arrows to move between windows, and Escape to return to the street. The pause button stops the animations. The initial setting respects reduced motion.
 

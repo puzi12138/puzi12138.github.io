@@ -1,72 +1,59 @@
 <!doctype html>
-<html lang="en" data-time="night" data-place="stall">
+<html lang="en" data-time="night">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="theme-color" content="#0b1e34">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#091b33">
   <meta name="description" content="A riverside walk through my mathematics and code. Visit the food stall, browse the bookshop, and open a letter with a puzzle.">
   <title>Moon Bay Street</title>
   <link rel="icon" href="moon.svg">
   <link rel="preload" href="fonts/fusion-pixel-12px-proportional-zh_hans.ttf.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="scene.css">
-  <link rel="stylesheet" href="street.css">
-  <script defer src="street.js"></script>
-  <script defer src="walker.js"></script>
+  <link rel="stylesheet" href="street.css?v=2">
+  <script defer src="street.js?v=2"></script>
+  <script defer src="ambient.js"></script>
+  <script defer src="walker.js?v=2"></script>
 </head>
-<body id="top">
-  <div id="banks" aria-hidden="true">
-    <div class="west"></div><div class="east"></div>
-  </div>
-  <header class="skyline">
-    <div class="topbar">
-      <div class="brand">
-        <img alt="" src="moon.svg" width="39" height="39">
-        <h1 id="title">Moon Bay Street</h1>
-        <span id="tag">I write proofs and code.</span>
-      </div>
-      <nav id="destinations" aria-label="Destinations">
-        <button data-place="stall" aria-pressed="true"><svg aria-hidden="true"><use href="icons.svg#pot"/></svg><span>Food stall</span></button>
-        <button data-place="book" aria-pressed="false"><svg aria-hidden="true"><use href="icons.svg#book"/></svg><span>Bookshop</span></button>
-        <button id="projects" aria-haspopup="dialog"><svg aria-hidden="true"><use href="icons.svg#projects"/></svg><span>Projects</span></button>
-      </nav>
-      <div class="utilities">
-        <label class="time-control">
-          <svg aria-hidden="true"><use id="skyicon" href="icons.svg#moon"/></svg>
-          <span id="period">Auto</span><i aria-hidden="true"></i>
-          <select id="time" aria-label="Time of day">
-            <option value="auto">Local time</option><option value="dawn">Dawn</option>
-            <option value="day">Day</option><option value="dusk">Dusk</option><option value="night">Night</option>
-          </select>
-        </label>
-        <button id="motion" aria-label="Pause animation"><svg aria-hidden="true"><use href="icons.svg#stop"/></svg></button>
-        <button id="language" lang="zh-CN">中文</button>
-        <a id="github" href="https://github.com/puzi12138" aria-label="GitHub" title="GitHub"><svg aria-hidden="true"><use href="icons.svg#github"/></svg></a>
-      </div>
+<body>
+  <header>
+    <div class="brand">
+      <img alt="" src="moon.svg" width="40" height="40">
+      <div><h1 id="title">Moon Bay Street</h1><span id="tag">I write proofs and code.</span></div>
+    </div>
+    <div class="utilities">
+      <label class="time-control">
+        <svg aria-hidden="true"><use id="skyicon" href="icons.svg#moon"/></svg>
+        <span id="period">Auto</span><i aria-hidden="true"></i>
+        <select id="time" aria-label="Time of day">
+          <option value="auto">Local time</option><option value="dawn">Dawn</option>
+          <option value="day">Day</option><option value="dusk">Dusk</option><option value="night">Night</option>
+        </select>
+      </label>
+      <button id="motion" aria-label="Pause animation"><svg aria-hidden="true"><use href="icons.svg#stop"/></svg></button>
+      <button id="language" lang="zh-CN">中文</button>
+      <a id="github" href="https://github.com/puzi12138" aria-label="GitHub" title="GitHub"><svg aria-hidden="true"><use href="icons.svg#github"/></svg></a>
     </div>
   </header>
-  <main>
-    <noscript>Please enable JavaScript to explore the street. <a href="https://github.com/puzi12138">GitHub profile</a></noscript>
-    <section id="hero" aria-label="By the river">
-      <div id="front" class="scene"></div>
+  <main id="walk">
+    <div id="shops" role="group" aria-label="Moon Bay Street">
+      <div class="landscape" id="front"></div>
+      <button class="door" data-shop="proof" aria-haspopup="dialog"><i></i><span></span></button>
+      <button class="door" data-shop="stats" aria-haspopup="dialog"><i></i><span></span></button>
       <button id="secret" aria-label="Pet the cat"><span aria-hidden="true"></span></button>
-      <a class="heroLink" href="#shops" aria-label="Walk to the other shops"><svg viewBox="0 0 22 16" aria-hidden="true"><path fill="currentColor" d="M1 1h4v2h3v2h6V3h3V1h4v3h-3v2h-3v2H7V6H4V4H1ZM5 9h3v2h6V9h3v3h-3v2H8v-2H5Z"/></svg></a>
-    </section>
-    <button id="calendar" aria-label="GitHub activity" aria-haspopup="dialog"></button>
-    <section id="shops" aria-label="Three windows along the waterfront">
-      <div id="lane" class="scene"></div>
-      <button class="door" data-shop="proof" aria-label="Mathematics" aria-haspopup="dialog"><i aria-hidden="true" class="flare"></i><i aria-hidden="true" class="detail"></i></button>
-      <button class="door" data-shop="oss" aria-label="Recent pull requests" aria-haspopup="dialog"><i aria-hidden="true" class="flare"></i><i aria-hidden="true" class="detail"></i></button>
-      <button class="door" data-shop="puzzle" aria-label="A letter with a puzzle" aria-haspopup="dialog"><i aria-hidden="true" class="flare"></i><i aria-hidden="true" class="detail"></i></button>
-    </section>
-    <footer>
-      <div class="hint"><svg aria-hidden="true"><use id="hinticon" href="icons.svg#star"/></svg><span id="whisper">Choose a window to explore.</span></div>
-      <button id="stars" aria-haspopup="dialog"><span></span></button>
-      <a id="profile" href="https://github.com/puzi12138" aria-label="GitHub">GitHub</a>
-      <a id="back" href="#top">Back to top ↑</a>
-    </footer>
+      <button class="door" data-shop="oss" aria-haspopup="dialog"><i></i><span></span></button>
+      <button class="door" data-shop="puzzle" aria-haspopup="dialog"><i></i><span></span></button>
+    </div>
   </main>
+  <button id="left" class="step" aria-label="Walk left"><svg viewBox="0 0 12 18" aria-hidden="true"><path fill="currentColor" d="M8 0h4v4h-2v2H8v2H6v2h2v2h2v2h2v4H8v-2H6v-2H4v-2H2V6h2V4h2V2h2Z"/></svg></button>
+  <button id="right" class="step" aria-label="Walk right"><svg viewBox="0 0 12 18" aria-hidden="true"><path fill="currentColor" d="M8 0h4v4h-2v2H8v2H6v2h2v2h2v2h2v4H8v-2H6v-2H4v-2H2V6h2V4h2V2h2Z"/></svg></button>
+  <footer>
+    <button id="activity" aria-haspopup="dialog"><svg aria-hidden="true"><use href="icons.svg#star"/></svg><span>Activity</span></button>
+    <span id="whisper"></span>
+    <button id="projects" aria-haspopup="dialog"><svg aria-hidden="true"><use href="icons.svg#projects"/></svg><span>Projects</span></button>
+  </footer>
+  <noscript>Explore the street with JavaScript enabled, or <a href="https://github.com/puzi12138">visit GitHub</a>.</noscript>
   <dialog id="shelf" aria-labelledby="heading">
-    <header><svg aria-hidden="true"><use id="shelfIcon" href="icons.svg#book"/></svg>
+    <header>
+      <svg aria-hidden="true"><use id="shelfIcon" href="icons.svg#book"/></svg>
       <h2 id="heading"></h2>
       <button id="close" aria-label="Close"><svg aria-hidden="true"><use href="icons.svg#closemark"/></svg></button>
     </header>

@@ -3,29 +3,28 @@
 const $ = id => document.getElementById(id);
 const root = document.documentElement;
 const query = new URLSearchParams(location.search);
-const narrow = matchMedia('(max-width: 700px)');
 const gentle = matchMedia('(prefers-reduced-motion: reduce)');
 const choices = ['auto','dawn','day','dusk','night'];
-const destinations = [...document.querySelectorAll('nav [data-place]')];
 const windows = [...document.querySelectorAll('.door')];
 let zh = ['zh','zh-CN'].includes(query.get('lang'));
-let place = query.get('shop') === 'book' ? 'book' : 'stall';
 let lighting = choices.includes(query.get('time')) ? query.get('time') : 'auto';
 let paused = gentle.matches;
 let period, data, version = 0, heart;
 const t = (en, cn) => zh ? cn : en;
 const site = 'https://github.com/puzi12138';
 const labels = {
+  stats: ['GitHub activity','贡献日历'],
   proof: ['Mathematics','数学研究'], oss: ['Recent pull requests','最近的开源贡献'],
   puzzle: ['A letter with a puzzle','信里的一道题'], projects: ['Projects','项目目录']
 };
-const hints = {
-  proof: ['Look through the telescope for a counterexample.', '在望远镜旁找一个小小的反例。'],
-  oss: ['See what changed in the latest patches.', '看看最近提交的代码。'],
-  puzzle: ['There’s a puzzle in the red mailbox.', '红信箱里藏着一道题。'],
-  default: ['Pick a window to look inside.', '点一点橱窗，看看里面有什么。']
-};
-const icons = { proof: 'book', oss: 'code', puzzle: 'letter', projects: 'projects', default: 'star' };
+const icons = { proof: 'book', oss: 'code', puzzle: 'letter', projects: 'projects', stats: 'star' };
+const walk = $('walk');
+const street = $('shops');
+const modal = $('shelf');
+const contents = $('contents');
+const positions = { proof: .18, stats: .5, oss: .77, puzzle: .92 };
+const initial = query.get('shop') === 'book' ? 'proof' : query.get('shop');
+let center = Object.hasOwn(positions, initial) ? positions[initial] : .5;
 const tag = (name, text, cls) => {
   const el = document.createElement(name);
   if (text != null) el.textContent = text;
@@ -50,15 +49,11 @@ function timeNow() {
 }
 function updateRoute() {
   const url = new URL(location.href);
-  for (const [key, value] of [['lang', zh && 'zh'], ['shop', place !== 'stall' && place], ['time', lighting !== 'auto' && lighting]]) {
+  for (const [key, value] of [['lang', zh && 'zh'], ['time', lighting !== 'auto' && lighting]]) {
     if (value) url.searchParams.set(key, value);
     else url.searchParams.delete(key);
   }
   history.replaceState(null, '', url);
-}
-function whisper(id = 'default') {
-  $('whisper').textContent = t(...hints[id]);
-  setIcon($('hinticon'), icons[id]);
 }
 function words() {
   root.lang = zh ? 'zh-CN' : 'en';
@@ -67,14 +62,7 @@ function words() {
   $('language').lang = zh ? 'en' : 'zh-CN';
   $('language').textContent = t('中文', 'EN');
   label($('language'), t('切换到简体中文', 'Switch to English'));
-  const shops = {stall: t('Food stall','夜食小摊'), book: t('Bookshop','星河书屋')};
-  for (const button of destinations) {
-    button.querySelector('span').textContent = shops[button.dataset.place];
-    button.setAttribute('aria-pressed', String(button.dataset.place === place));
-  }
-  $('destinations').setAttribute('aria-label', t('Destinations','逛街'));
-  $('hero').setAttribute('aria-label', shops[place]);
-  $('shops').setAttribute('aria-label', t('Three windows along the waterfront','河畔三扇橱窗'));
+  $('shops').setAttribute('aria-label', t('Riverside shops','河畔商店'));
   $('projects').querySelector('span').textContent = t(...labels.projects);
   $('time').value = lighting;
   const times = t(['Auto','Dawn','Day','Dusk','Night'], ['自动','清晨','白天','黄昏','夜晚']);
@@ -85,20 +73,22 @@ function words() {
   label($('motion'), paused ? t('Play animations','播放动画') : t('Pause animations','暂停动画'));
   setIcon($('motion').querySelector('use'), paused ? 'play' : 'stop');
   $('motion').setAttribute('aria-pressed',String(paused));
-  label($('secret'), place === 'stall' ? t('Pet the cat','摸摸橘猫') : t('Browse the shelves','翻翻书架'));
-  label(document.querySelector('.heroLink'), t('Walk to the other shops','沿河逛逛'));
-  for (const win of windows) win.setAttribute('aria-label', t(...labels[win.dataset.shop]));
-  $('back').textContent = t('Back to top ↑', '回到街口 ↑');
-  label($('close'), t('Return to the street', '回到街上'));
-  whisper();
+  label($('secret'), t('Pet the cat','摸摸橘猫'));
+  label($('left'),t('Walk left','向左走'));
+  label($('right'),t('Walk right','向右走'));
+  label($('close'), t('Return to the street','回到街上'));
+  for (const win of windows) {
+    const title = t(...labels[win.dataset.shop]);
+    win.setAttribute('aria-label', title);
+    win.querySelector('span').textContent = title;
+  }
   const stats = data?.stats;
-  $('calendar').setAttribute('aria-label', stats ? t(
-    stats.contributions + ' contributions in one year, ' + stats.current_streak + ' day streak, longest ' + stats.longest_streak + ' days. ' + stats.merged_prs + ' of ' + stats.prs + ' PRs merged. View recent pull requests.',
-    '近一年贡献 ' + stats.contributions + ' 次，连续 ' + stats.current_streak + ' 天，最长 ' + stats.longest_streak + ' 天。' + stats.prs + ' 个 PR 中已合并 ' + stats.merged_prs + ' 个。浏览最近的 PR。'
-  ) : t(...labels.oss));
-  $('stars').textContent = data ? t(data.projects.length+' projects · '+data.stars+' stars', data.projects.length+' 个项目 · '+data.stars+' 颗星') : t(...labels.projects);
+  $('activity').querySelector('span').textContent = stats
+    ? t(stats.contributions.toLocaleString('en-US')+' contributions', '近一年 '+stats.contributions+' 次贡献')
+    : t('Activity','贡献日历');
+  label($('activity'), t(...labels.stats));
+  $('whisper').textContent = t('Explore the glowing windows', '点一点发光的橱窗');
 }
-
 // Never insert remote SVG markup into the document. Only the local image
 // needs a static variant when the visitor pauses the contribution snake.
 const variants = new Map();
@@ -116,77 +106,49 @@ async function source(file, freeze) {
   }
   return variants.get(key);
 }
-async function draw(id, files, v, alt, freeze = false) {
-  const layer = $(id);
-  const key = files.join(':') + ':' + freeze;
-  if (layer.dataset.key === key) {
-    layer.firstChild.alt = alt;
-    return;
-  }
-  const result = await Promise.all(files.map(async (file,i) => {
-    const img = new Image();
-    img.alt = i ? '' : alt;
-    img.decoding = 'async';
-    if (id === 'front' && !i) img.fetchPriority = 'high';
-    img.src = await source(file,freeze);
-    await img.decode();
-    return img;
-  }));
-  if (v !== version) return;
-  layer.replaceChildren(...result);
-  layer.dataset.key = key;
-}
 function scene() {
   const v = ++version;
   period = lighting === 'auto' ? timeNow() : lighting;
   const tone = ['day','dawn'].includes(period) ? 'day' : 'night';
   root.dataset.time = period;
-  root.dataset.place = place;
   document.body.dataset.paused = String(paused);
   document.querySelector('meta[name=theme-color]').content = getComputedStyle(root).getPropertyValue('--sky').trim();
   words();
-  const art = name => {
-    const stem = name + '-' + tone;
-    return paused ? [stem+'.webp'] : [stem+'.webp', stem+'-fx.svg'];
-  };
-  const cal = 'metrics-'+tone+(narrow.matches ? '-mobile' : '')+(zh ? '-zh-CN' : '')+'.svg';
-  const mainAlt = place === 'stall' ? t('A ginger cat beside a pot of soup at the riverside stall.', '河边小摊前，橘猫守着一锅热汤。') :
-    t('A bookshop with a telescope by the river.', '临河的书屋与望远镜。');
-  Promise.all([
-    draw('front', art(place), v, mainAlt),
-    draw('calendar', [cal], v, '', paused),
-    draw('lane', art('lane'), v, t('A telescope, a bank of computers and a red mailbox.', '望远镜、电脑和红色信箱。'))
-  ]).then(() => {
-    if (v === version) document.body.dataset.ready = [place,period,root.lang,paused?'still':'live'].join('-');
+  const current = $('front').firstChild;
+  const img = current?.dataset.tone === tone ? current : new Image();
+  img.alt = t('A riverside promenade with a telescope above the bookshop, a steaming soup pot, a ginger cat, an old computer and a red mailbox.',
+    '河边的石板路串起书屋、夜食小摊和一家摆着旧电脑的小店。橘猫坐在锅旁，街角有个红信箱。');
+  img.fetchPriority = 'high';
+  img.dataset.tone = tone;
+  if (!img.src) img.src = 'assets/panorama-'+tone+'.webp';
+  img.decode().then(() => {
+    if (v !== version) return;
+    if (img !== current) $('front').replaceChildren(img);
+    document.body.dataset.ready = [period,root.lang,paused?'still':'live'].join('-');
   }).catch(() => {
-    if (v === version) $('whisper').textContent = t('Part of the street failed to load. Please refresh.', '街景未完全载入，请刷新。');
+    if (v !== version) return;
+    const error = tag('a', t('Visit my GitHub profile','访问 GitHub 主页'),'error');
+    error.href = site;
+    $('front').replaceChildren(error);
   });
+  if (modal.open && $('calendar')) refreshCalendar();
 }
 function change() { updateRoute(); scene(); }
 $('time').onchange = e => { lighting = e.target.value; change(); };
 $('language').onclick = () => { zh = !zh; change(); };
 $('motion').onclick = () => { paused = !paused; scene(); };
-for (const b of destinations) b.onclick = () => {
-  $('secret').classList.remove('pet');
-  place = b.dataset.place;
-  change();
-};
 $('secret').onclick = () => {
-  if (place === 'book') return openShelf('proof');
   clearTimeout(heart);
   $('secret').classList.remove('pet');
   void $('secret').offsetWidth;
   $('secret').classList.add('pet');
   heart = setTimeout(() => $('secret').classList.remove('pet'), 1500);
 };
-narrow.addEventListener('change',scene);
 gentle.addEventListener('change',() => { paused = gentle.matches; scene(); });
 function clock() { if (lighting === 'auto' && timeNow() !== period) scene(); }
 setInterval(clock, 60000);
 document.addEventListener('visibilitychange', clock);
 
-const modal = $('shelf');
-const contents = $('contents');
 function directory(category) {
   const groups = {all: t('All','全部'), math: t('Math','数学'), tools: t('Tools','工具'), games: t('Games & art','游戏与像素画'), other: t('Other','其他')};
   const bar = tag('div', null, 'toolbar');
@@ -251,23 +213,52 @@ function puzzle() {
     tag('p',t('How should you arrange the clocks to maximize the expected number selected?', '怎样排列快慢钟，才能让最终选中数量的期望最大？')), details,
     link(url + t('','/blob/main/README.zh-CN.md'),t('Read the proof ↗','阅读完整证明 ↗'),'inline'));
 }
+async function refreshCalendar() {
+  const calendar = $('calendar');
+  if (!calendar) return;
+  const tone = ['day','dawn'].includes(period) ? 'day' : 'night';
+  const file = 'metrics-'+tone+'-mobile'+(zh ? '-zh-CN' : '')+'.svg';
+  const img = new Image();
+  img.alt = t('Contributions, streaks and pull requests','贡献日历、连续贡献和 PR 统计');
+  try {
+    img.src = await source(file,paused);
+    await img.decode();
+    calendar.replaceChildren(img);
+  } catch { calendar.hidden = true; }
+}
+function calendar() {
+  const stats = data.stats;
+  const holder = tag('div');
+  holder.id = 'calendar';
+  const facts = tag('div',null,'facts');
+  facts.append(tag('span', t(stats.current_streak+' day streak', '已连续贡献 '+stats.current_streak+' 天')),
+    tag('span',t('Best streak · '+stats.longest_streak+' days','最长连续 '+stats.longest_streak+' 天')),
+    tag('span',t(data.stars+' stars','获得 '+data.stars+' 颗星')));
+  const browse = tag('button',t('Recent pull requests →','浏览最近的 PR →'),'action');
+  browse.onclick = () => openShelf('oss');
+  contents.append(holder, facts, tag('p', t(
+    stats.contributions.toLocaleString('en-US')+' contributions in the year ending '+stats.as_of+'.',
+    '截至 '+stats.as_of+'，近一年共有 '+stats.contributions+' 次贡献。'),'meta'), browse);
+  refreshCalendar();
+}
 function openShelf(kind) {
   contents.replaceChildren();
   $('heading').textContent = t(...labels[kind]);
   setIcon($('shelfIcon'),icons[kind]);
   if (kind === 'puzzle') puzzle();
   else if (data) {
-    if (kind === 'oss') activity();
+    if (kind === 'stats') calendar();
+    else if (kind === 'oss') activity();
     else directory(kind === 'proof' ? 'math' : 'all');
   } else {
-    const file = {oss:'PATCHES',projects:'PROJECTS',proof:'NOTES'}[kind];
+    const file = {stats:'README',oss:'PATCHES',projects:'PROJECTS',proof:'NOTES'}[kind];
     contents.append(link(site+'/blob/main/'+file+t('.md','.zh-CN.md'),t('Open on GitHub ↗','在 GitHub 上打开 ↗'),'inline'));
   }
   if (!modal.open) modal.showModal();
   modal.scrollTop = 0;
 }
-$('projects').onclick = $('stars').onclick = () => openShelf('projects');
-$('calendar').onclick = () => openShelf('oss');
+$('projects').onclick = () => openShelf('projects');
+$('activity').onclick = () => openShelf('stats');
 $('close').onclick = () => modal.close();
 modal.addEventListener('keydown', event => {
   if (event.key === 'Escape') {
@@ -280,30 +271,83 @@ modal.onclick = event => {
   const box = modal.getBoundingClientRect();
   if (event.clientX < box.left || event.clientX > box.right || event.clientY < box.top || event.clientY > box.bottom) modal.close();
 };
-for (const [i, win] of windows.entries()) {
-  const light = () => { win.classList.add('lit'); whisper(win.dataset.shop); };
-  const dim = () => { win.classList.remove('lit'); whisper(); };
-  win.onmouseenter = light;
-  win.onmouseleave = dim;
-  win.onfocus = () => { light(); window.MoonWalker?.go((i+.5)/3); };
-  win.onblur = dim;
-  win.onclick = () => openShelf(win.dataset.shop);
-  win.onkeydown = e => {
-    if (!['ArrowLeft','ArrowRight'].includes(e.key)) return;
-    e.preventDefault();
-    windows[(i+(e.key==='ArrowLeft'?2:1))%3].focus();
-  };
+// Phones are a moving window onto exactly the same street as a large display.
+function limits() {
+  const max = walk.scrollWidth - walk.clientWidth;
+  walk.dataset.pan = String(max > 2);
+  $('left').hidden = walk.scrollLeft <= 2;
+  $('right').hidden = walk.scrollLeft >= max - 2;
 }
-for (const bank of $('banks').children) {
-  for (let i = 0; i < 35; i++) {
-    const bit = tag('i', null, i < 3 ? 'mist' : i < 17 ? 'reflection' : '');
-    const height = i < 3 ? 25+i*6 : i < 17 ? 68+Math.random()*15 : 17+Math.random()*55;
-    bit.style.top = height + '%';
-    bit.style[bank.className === 'west' ? 'left' : 'right'] = (Math.random()*38) + '%';
-    bit.style.animationDelay = -Math.random()*(i < 3 ? 48 : 6)+'s';
-    bank.append(bit);
+function pan(x,smooth = true) {
+  center = Math.max(0, Math.min(1,x));
+  walk.scrollTo({left: center * street.offsetWidth - walk.clientWidth / 2,
+    behavior: smooth && !paused ? 'smooth' : 'instant'});
+  limits();
+}
+function step(delta) {
+  const here = (walk.scrollLeft + walk.clientWidth / 2) / street.offsetWidth;
+  const stops = Object.values(positions);
+  const target = delta > 0 ? stops.find(x => x > here + .035) ?? 1 :
+    stops.reverse().find(x => x < here - .035) ?? 0;
+  window.MoonWalker?.go(target);
+  pan(target);
+}
+$('left').onclick = () => step(-1);
+$('right').onclick = () => step(1);
+walk.addEventListener('scroll', () => {
+  if (walk.scrollWidth > walk.clientWidth + 2) center = (walk.scrollLeft + walk.clientWidth / 2) / street.offsetWidth;
+  limits();
+}, {passive:true});
+window.addEventListener('resize', () => pan(center,false));
+let press = null, suppressUntil = 0;
+walk.addEventListener('pointerdown', e => {
+  if (!e.isPrimary || e.button) return;
+  press = {x:e.clientX, y:e.clientY, id:e.pointerId, left:walk.scrollLeft, dragging:false};
+});
+window.addEventListener('pointermove', e => {
+  if (!press || press.id !== e.pointerId) return;
+  if (Math.hypot(e.clientX - press.x, e.clientY - press.y) >= 8) {
+    press.dragging = true;
+    walk.classList.add('dragging');
   }
+  if (!press.dragging || e.pointerType === 'touch') return;
+  walk.scrollLeft = press.left + press.x - e.clientX;
+});
+function release(e) {
+  if (!press || press.id !== e.pointerId) return;
+  if (press.dragging || Math.hypot(e.clientX - press.x,e.clientY - press.y) >= 8) suppressUntil = e.timeStamp+250;
+  press = null;
+  walk.classList.remove('dragging');
 }
+window.addEventListener('pointerup',release);
+window.addEventListener('pointercancel',release);
+walk.addEventListener('click', e => {
+  if (e.detail && e.timeStamp <= suppressUntil) {
+    e.preventDefault();
+    e.stopPropagation();
+  }
+}, true);
+for (const win of windows) {
+  win.onmouseenter = e => { if (matchMedia('(hover:hover)').matches && !e.buttons) win.classList.add('lit'); };
+  win.onmouseleave = win.onblur = () => win.classList.remove('lit');
+  win.onfocus = () => {
+    if (win.matches(':focus-visible')) {
+      const x = positions[win.dataset.shop];
+      window.MoonWalker?.go(x);
+      pan(x);
+    }
+  };
+  win.onclick = () => openShelf(win.dataset.shop);
+}
+window.addEventListener('keydown', e => {
+  if (modal.open || e.target === $('time') || !['ArrowLeft','ArrowRight'].includes(e.key) || e.altKey || e.ctrlKey || e.metaKey) return;
+  e.preventDefault();
+  const i = windows.indexOf(document.activeElement);
+  const dir = e.key === 'ArrowRight' ? 1 : -1;
+  if (i < 0 && walk.dataset.pan === 'true') step(dir);
+  else windows[i < 0 ? (dir > 0 ? 0 : windows.length - 1) : (i+dir+windows.length)%windows.length].focus({preventScroll:true});
+});
+pan(center,false);
 scene();
 fetch('data/github.json').then(res => {
   if (!res.ok) throw Error('Unavailable snapshot');

@@ -9,7 +9,7 @@
   sprite.setAttribute('aria-hidden', 'true');
   sprite.style.cssText = [
     'position:absolute', 'pointer-events:none', 'user-select:none', 'z-index:3',
-    'top:82%', 'height:15%', 'width:auto', 'max-width:none', 'image-rendering:pixelated',
+    'top:79%', 'height:9.8%', 'width:auto', 'max-width:none', 'image-rendering:pixelated',
     'transform:translate(-50%,-91%)'
   ].join(';');
   street.append(sprite);
@@ -186,7 +186,7 @@
   let x = 0.42, target = 0.54, facing = 1, step = 0;
   let visible = !('IntersectionObserver' in window), timer = 0;
   let idle = 0, requested = false, nextStop = 0;
-  const stops = [0.75, 0.90, 0.48, 0.27, 0.12, 0.45, 0.67, 0.84, 0.32];
+  const stops = [0.76, 0.92, 0.55, 0.36, 0.18, 0.45, 0.64, 0.82, 0.30];
   function draw() {
     const moving = idle === 0;
     const bob = moving ? [0, 1, 0, 0][step % 4] : Number(idle % 16 > 11);
@@ -231,7 +231,7 @@
     } else {
       const distance = target - x;
       facing = Math.sign(distance) || facing;
-      const stride = 0.15 * (801 / 1962) / 44 * 2.7;
+      const stride = 0.098 * (941 / 1672) / 44 * 2.7;
       if (Math.abs(distance) <= stride) {
         x = target;
         idle = 1;
@@ -261,9 +261,28 @@
     const bounds = street.getBoundingClientRect();
     if (bounds.width) go((event.clientX - bounds.left) / bounds.width);
   }
-  street.addEventListener('pointerdown', visit, { passive: true });
+  // Observe the gesture even when the scroll viewport captures the pointer.
+  // Once it has crossed the threshold, returning to the start is still a drag.
+  let press = null, lastDrag = -Infinity;
+  const moved = event => Math.hypot(event.clientX - press.x, event.clientY - press.y) >= 8;
+  street.addEventListener('pointerdown', event => {
+    press = event.isPrimary && !event.button && !blocked()
+      ? { id: event.pointerId, x: event.clientX, y: event.clientY, dragged: false }
+      : null;
+  }, { passive: true, capture: true });
+  window.addEventListener('pointermove', event => {
+    if (press && event.pointerId === press.id && moved(event)) press.dragged = true;
+  }, { passive: true, capture: true });
+  window.addEventListener('pointerup', event => {
+    if (!press || event.pointerId !== press.id) return;
+    if (press.dragged || moved(event)) lastDrag = event.timeStamp;
+    else visit(event);
+    press = null;
+  }, { passive: true, capture: true });
+  window.addEventListener('pointercancel', () => { press = null; }, { passive: true, capture: true });
   street.addEventListener('pointerover', event => {
-    if (event.pointerType === 'mouse' && event.target.closest('button, a')) visit(event);
+    if (event.pointerType === 'mouse' && !event.buttons && !press &&
+        event.timeStamp - lastDrag > 100 && event.target.closest('.door')) visit(event);
   }, { passive: true });
   document.addEventListener('visibilitychange', () => schedule());
   new MutationObserver(() => schedule()).observe(document.body, {
