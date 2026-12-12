@@ -35,9 +35,30 @@ jobs:
           git commit -m "Refresh public GitHub activity"
           git push
           echo "updated=true" >> "$GITHUB_OUTPUT"
-      # A push made by GITHUB_TOKEN does not trigger a branch-based Pages build.
-      - name: Request a Pages build
+      # Some branch deployments start on push. Do not cancel a build by
+      # submitting a second request for the same revision.
+      - name: Verify the Pages build and request one if missing
         if: steps.publish.outputs.updated == 'true' || github.event_name == 'workflow_dispatch'
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh api --method POST "repos/${GITHUB_REPOSITORY}/pages/builds"
+        run: |
+          revision=$(git rev-parse HEAD)
+          builds="repos/${GITHUB_REPOSITORY}/pages/builds"
+          for attempt in {1..24}; do
+            sleep 5
+            read -r commit status < <(gh api "$builds/latest" --jq '[.commit, .status] | @tsv')
+            if [[ "$commit" == "$revision" ]]; then
+              echo "Pages $commit is $status"
+              case "$status" in
+                built) exit 0 ;;
+                errored) exit 1 ;;
+              esac
+            elif [[ "$(gh api "repos/${GITHUB_REPOSITORY}/commits/main" --jq .sha)" != "$revision" ]]; then
+              echo "A newer revision superseded this snapshot."
+              exit 0
+            elif (( attempt == 3 )); then
+              gh api --method POST "$builds"
+            fi
+          done
+          echo "Timed out waiting for Pages to build $revision."
+          exit 1
