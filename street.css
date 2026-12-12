@@ -1,0 +1,241 @@
+@font-face {
+  font-family: Bay;
+  src: url("fonts/fusion-pixel-12px-proportional-zh_hans.ttf.woff2") format("woff2");
+  font-display: swap;
+}
+:root {
+  color-scheme: dark;
+  --sky: #0b1d32; --panel: #102b43; --selected: #1a4256;
+  --edge: #32637b; --line: #204359; --ink: #ffefcc; --soft: #b6d6de;
+  --gold: #ffcf82; --jade: #89ead7; --dark: #071422; --beam: #488a90;
+  --west: url("assets/west-night.png"); --east: url("assets/east-night.png");
+  --light: transparent; --tone: none;
+  --width: min(77vw, 1250px);
+  font: 18px/1.4 Bay, monospace;
+  background: var(--sky); color: var(--ink);
+}
+:root:is([data-time=day],[data-time=dawn]) {
+  color-scheme: light;
+  --sky: #e1f1de; --panel: #f3f7e5; --selected: #c3e4d1;
+  --edge: #568e81; --line: #9dc8b3; --ink: #123f49; --soft: #285c60;
+  --gold: #904317; --jade: #006957; --dark: #154354; --beam: #49847f;
+  --west: url("assets/west-day.png"); --east: url("assets/east-day.png");
+}
+:root[data-time=dawn] {
+  --sky: #fff0d8; --selected: #f5d7b7; --line: #dabfa6; --beam: #af745c;
+  --west: url("assets/west-dawn.png"); --east: url("assets/east-dawn.png");
+  --tone: sepia(.24) saturate(1.04);
+  --light: linear-gradient(160deg, #ffa68963, #ffd99127 45%, #cc78911c);
+}
+:root[data-time=dusk] {
+  --sky: #2b233e; --panel: #382c49; --selected: #573955; --edge: #855777;
+  --line: #583b5c; --ink: #fff0dd; --soft: #ebc8da; --beam: #c28183;
+  --jade: #9beaeb; --west: url("assets/west-dusk.png"); --east: url("assets/east-dusk.png");
+  --tone: sepia(.17) hue-rotate(-13deg) brightness(1.13);
+  --light: linear-gradient(167deg, #ff87548a 0%,#e7698938 32%,#ae488517 70%,#6225852b);
+}
+* { box-sizing: border-box }
+html { scroll-behavior: smooth; scrollbar-color: var(--beam) var(--sky) }
+body, h1, h2, p { margin: 0 }
+body { min-height: 100vh; min-height: 100svh; isolation: isolate }
+button, select, a, input { color: inherit; font: inherit; touch-action: manipulation }
+button, a, select { cursor: pointer; -webkit-tap-highlight-color: transparent }
+button, select { border: 0; padding: 0; background: none }
+a { text-decoration: none }
+svg { width: 21px; height: 21px; flex: none; shape-rendering: crispEdges }
+button, nav, .brand, .utilities, .topbar, .time-control, #github, footer, .hint, dialog header {
+  display: flex; align-items: center; gap: 9px;
+}
+button, #github { justify-content: center }
+button:hover, a:hover, .time-control:hover { color: var(--gold) }
+:focus-visible, .time-control:focus-within { outline: 2px dashed var(--gold); outline-offset: 3px }
+::selection { background: var(--jade); color: var(--sky) }
+
+/* The water stays on the horizon as the visitor walks down the street. */
+#banks { position: fixed; inset: 0; z-index: -1; display: flex; justify-content: space-between; pointer-events: none }
+#banks > div { width: calc((100% - var(--width))/2 + 4px); position: relative; image-rendering: pixelated; overflow: hidden; background-size: max(100%, min(286%, 69vh)) 100% }
+.west { background-image: var(--west); background-position: left center }
+.east { background-image: var(--east); background-position: right center }
+#banks i { position: absolute; width: 3px; height: 3px; background: #fff1b0; animation: glint 6s steps(6) infinite; box-shadow: 0 0 6px #ffbb49 }
+#banks .reflection { height: 2px; width: 13px; animation-name: ripple }
+#banks .mist {
+  width: 110px; height: 10px; color: #fffbd1; background: currentColor;
+  box-shadow: 24px -7px currentColor, 12px 5px currentColor, 42px 6px currentColor, -19px 2px currentColor;
+  clip-path: polygon(0 85%,20% 85%,20% 55%,38% 55%,38% 35%,52% 35%,52% 0,60% 0,60% 40%,76% 40%,76% 70%,100% 70%,100% 100%,0 100%);
+  animation: drift 50s linear infinite; opacity: .16;
+}
+[data-time=night] #banks .mist { opacity: .05 }
+@keyframes glint { 0%,100% { opacity: .04; transform: translate(0,0) } 45% { opacity: .9; transform: translate(5px,-8px) } 75% { opacity: .23; transform: translate(8px,-9px) } }
+@keyframes ripple { 0%,100% { opacity: 0; transform: scaleX(.15) } 40% { opacity: .58; transform: translateX(8px) } }
+@keyframes drift { from { transform: translateX(-260px) } to { transform: translateX(260px) } }
+
+.skyline, footer { background: var(--sky); position: relative; z-index: 5 }
+.skyline { border-bottom: 2px solid var(--beam); box-shadow: 0 3px var(--dark) }
+.topbar { width: min(100%, 1512px); margin: auto; padding: 0 clamp(14px, 3.2vw, 56px); min-height: 72px; gap: clamp(12px,1.7vw,30px) }
+.brand { margin-right: auto; white-space: nowrap; gap: 13px }
+.brand img { image-rendering: pixelated }
+[data-time=day] .brand img, [data-time=dawn] .brand img { filter: saturate(1.7) brightness(.64) }
+h1 { font: 26px/1 Bay, monospace; letter-spacing: .8px }
+:lang(zh-CN) h1 { letter-spacing: 3px }
+#tag { border-left: 2px solid var(--line); padding-left: 20px; margin-left: 7px; color: var(--soft); font-size: 16px }
+#tag::after { content: ''; width: 7px; height: 3px; background: var(--gold); display: inline-block; margin-left: 5px; animation: blink 1.35s steps(1) infinite }
+@keyframes blink { 50% { opacity: 0 } }
+nav { gap: 6px }
+.topbar button, .utilities > *, .time-control { min-height: 40px; white-space: nowrap }
+nav button { padding: 3px 12px; font-size: 17px; color: var(--soft); border: 2px solid transparent }
+nav button[aria-pressed=true] { color: var(--ink); background: var(--selected); border-color: var(--edge); box-shadow: inset 0 -3px var(--line) }
+nav button[aria-pressed=true] svg, #skyicon { color: var(--gold) }
+nav button[aria-pressed=true] { clip-path: polygon(0 4px,4px 4px,4px 0,100% 0,100% calc(100% - 4px),calc(100% - 4px) calc(100% - 4px),calc(100% - 4px) 100%,0 100%) }
+nav button[aria-pressed=true]:focus-visible { clip-path: none }
+.utilities { font-size: 16px; gap: 11px }
+.utilities::before { content: ""; height: 24px; width: 2px; background: var(--line); margin-right: 9px }
+.utilities > * { min-width: 34px }
+.time-control { position: relative; gap: 7px; min-width: 82px; justify-content: center }
+.time-control > i { width: 7px; height: 7px; border: solid currentColor; border-width: 0 2px 2px 0; transform: translateY(-2px) rotate(45deg) }
+.time-control select { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; background: var(--panel) }
+#language { font-size: 17px; min-width: 41px }
+#github svg { shape-rendering: geometricPrecision; width: 23px; height: 23px }
+
+main {
+  width: var(--width); margin: auto; position: relative; background: var(--panel);
+  box-shadow: 0 0 0 2px var(--beam),0 0 0 5px var(--dark),0 0 45px 6px #03112670;
+}
+#hero, #shops { position: relative; isolation: isolate; overflow: hidden }
+#hero { aspect-ratio: 1816/866 }
+#shops { aspect-ratio: 1962/801 }
+[data-time=night] :is(#hero,#shops)::after {
+  content: ""; position: absolute; pointer-events: none; inset: -90px -12px 0 0;
+  background: url("assets/rain.svg") repeat; background-size: 180px 90px;
+  animation: showers 1.15s linear infinite; opacity: .35;
+}
+@keyframes showers { to { transform: translateY(90px) } }
+body[data-paused=true] :is(#hero,#shops)::after { display: none }
+.scene, .scene img, .scene::after, #calendar img { display: block; position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; user-select: none }
+.scene img { object-fit: cover; object-position: 50% 50%; filter: var(--tone) }
+.scene::after { content: ""; background: var(--light); mix-blend-mode: screen }
+[data-place=book] #front img { object-position: 59% 50% }
+#calendar { width: 100%; position: relative; z-index: 3; aspect-ratio: 1600/204; margin: -1.66% 0 -.17%; outline-offset: -6px }
+#calendar:hover { filter: brightness(1.07) }
+#secret { position: absolute; left: 58.1%; top: 75%; width: 8%; height: 17%; min-width: 44px; min-height: 44px; transform: translate(-50%,-50%); z-index: 1 }
+#secret span { pointer-events: none; width: 26px; height: 22px; background: #ff757a; opacity: 0; clip-path: polygon(0 14%,13% 14%,13% 0,39% 0,39% 14%,61% 14%,61% 0,87% 0,87% 14%,100% 14%,100% 55%,84% 55%,84% 69%,70% 69%,70% 84%,59% 84%,59% 100%,41% 100%,41% 84%,30% 84%,30% 69%,16% 69%,16% 55%,0 55%) }
+#secret.pet span { animation: purr 1.5s steps(9) both }
+@keyframes purr { 0% { opacity: 0; transform: translateY(-20px) scale(.3) } 20%,65% { opacity: 1 } 100% { opacity: 0; transform: translateY(-90px) } }
+[data-place=book] #secret { width: 39%; left: 57%; top: 57%; height: 54% }
+footer { padding: 16px 24px; border-top: 3px solid var(--beam); gap: 24px; font-size: 16px; line-height: 1.4; color: var(--soft) }
+.hint { margin-right: auto }
+.hint svg { color: var(--gold); width: 17px }
+footer a, footer button { min-height: 36px; display: flex; align-items: center; white-space: nowrap; color: var(--ink) }
+#stars { color: var(--jade) }
+#stars:hover { color: var(--gold) }
+#profile { display: none }
+noscript { display: block; padding: 1rem }
+noscript a { text-decoration: underline }
+
+/* A single scrollable reading pane keeps the street visible behind it. */
+html:has(dialog[open]) { overflow: hidden }
+dialog {
+  width: min(680px, 100% - 32px); padding: 0; background: var(--panel); color: var(--ink);
+  border: 2px solid var(--beam); outline: 4px solid var(--dark); box-shadow: 0 11px 0 3px #02132380;
+  max-height: 84vh; max-height: 84svh; overflow: auto; overscroll-behavior: contain;
+}
+dialog::backdrop { background: #031125a8; backdrop-filter: blur(4px) }
+dialog header { padding: 15px 24px; position: sticky; top: 0; z-index: 4; background: var(--sky); gap: 13px; color: var(--gold); border-bottom: 2px solid var(--edge) }
+h2 { font: 24px/1.3 Bay, monospace }
+#close { margin-left: auto; min-width: 36px; min-height: 36px; background: var(--selected); color: var(--soft) }
+#close svg { width: 17px }
+#contents { padding: 20px 24px 26px }
+#contents p { line-height: 1.6; margin-bottom: 16px }
+.toolbar, .groups { display: flex; gap: 8px; flex-wrap: wrap; align-items: center }
+.toolbar { justify-content: space-between; margin-bottom: 13px }
+.groups { margin-bottom: 12px; gap: 6px }
+.groups button, .action { font-size: 16px; padding: 7px 11px; min-height: 37px; background: var(--selected); color: var(--soft); border-bottom: 2px solid var(--edge) }
+.groups button[aria-pressed=true], .action { color: var(--ink); border-color: var(--gold) }
+.action, .groups button:hover { color: var(--gold) }
+.toolbar input { width: min(100%,260px); padding: 7px 10px; font-size: 16px; background: var(--sky); border: 2px solid var(--edge); border-radius: 0 }
+input::placeholder { color: var(--soft) }
+.meta { font-size: 15px; color: var(--soft) }
+.results a { display: block; padding: 13px 0; border-bottom: 2px dotted var(--edge); overflow-wrap: anywhere }
+.results a:last-child { border: 0; padding-bottom: 0 }
+.row { display: flex; justify-content: space-between; align-items: baseline; gap: 14px }
+.row .meta { flex-shrink: 0 }
+.results a:hover .name { color: var(--gold); text-decoration: underline; text-underline-offset: 4px }
+.name, .inline { color: var(--jade) }
+.blurb { display: block; font: 15px/1.55 system-ui, sans-serif; margin-top: 5px; color: var(--soft) }
+.inline { display: inline-block; text-decoration: underline; text-underline-offset: 4px }
+.letter { margin: 6px 0 20px; padding: 13px; border-block: 2px dotted var(--edge) }
+.letter summary { cursor: pointer; color: var(--gold) }
+.letter[open] summary { margin-bottom: 10px }
+[hidden] { display: none !important }
+body[data-paused=true] *, body[data-paused=true] ::before, body[data-paused=true] ::after { animation-play-state: paused !important; transition: none !important }
+body[data-paused=true] #secret.pet span { animation: none; opacity: 1; transform: translateY(-40px) }
+@media (prefers-reduced-motion:reduce) { html { scroll-behavior: auto } }
+@media (min-width: 1850px) { :root { --width: min(72vw, 1590px) } }
+@media (max-width: 1270px) { #tag { display: none } :root { --width: 82vw } }
+@media (max-width: 980px) {
+  :root { --width: 92vw }
+  .topbar { padding: 0 14px; gap: 10px; min-height: 64px }
+  h1 { font-size: 22px }
+  .brand { gap: 8px }
+  .brand img { width: 32px; height: 32px }
+  nav button { padding: 3px 8px; gap: 6px; font-size: 16px }
+  .utilities { gap: 5px }
+  .utilities::before { margin-right: 5px }
+  #banks > div { background-size: auto 100% }
+}
+@media (max-width: 825px) {
+  :root { --width: 100% }
+  #banks { display: none }
+  main { box-shadow: none }
+  .topbar { display: grid; grid-template-columns: 1fr auto; grid-template-rows: 49px 43px; padding: 0 12px 6px; gap: 0 6px }
+  .utilities { grid-area: 1/2; gap: 4px }
+  .utilities::before { display: none }
+  nav { grid-column: 1 / -1 }
+  nav button { flex: 1; padding: 2px; min-height: 36px }
+  nav button svg { width: 18px }
+  footer { gap: 12px; padding: 10px 14px; font-size: 15px }
+  #hero { aspect-ratio: 1.64 }
+  #secret { left: 60.5% }
+}
+@media (max-width: 700px) {
+  #calendar { aspect-ratio: 800/310; margin-top: -3.32%; margin-bottom: -.45% }
+  #hero { aspect-ratio: 1.4 }
+  #front img { object-position: 49% 50% }
+  #secret { left: 62.6% }
+  .heroLink { bottom: 2.8%; width: 46px; height: 42px }
+  .heroLink svg { width: 23px; height: 18px }
+  .flare { width: 12px }
+  footer { flex-wrap: wrap; gap: 2px 16px }
+  .hint { flex-basis: 100%; min-height: 30px }
+  #stars { margin-right: auto }
+}
+@media (max-width: 520px) {
+  h1 { font-size: clamp(16px,4.9vw,22px); letter-spacing: 0 }
+  .brand { gap: 6px }
+  .brand img { width: 27px; height: 27px }
+  .topbar { padding-inline: 10px }
+  .utilities > * { min-width: 30px }
+  .utilities svg { width: 18px }
+  .utilities .time-control { min-width: 68px; font-size: 15px; gap: 5px }
+  #language { min-width: 34px; font-size: 16px }
+  #hero { aspect-ratio: 1.23 }
+  #secret { left: 64.6% }
+  #contents { padding: 16px; font-size: 17px }
+  dialog header { padding: 10px 16px }
+  h2 { font-size: 21px }
+  .toolbar input { width: 100% }
+  .groups button { font-size: 15px; padding-inline: 8px }
+  .row .meta { font-size: 13px }
+  .row { gap: 6px }
+}
+@media (max-width: 395px) {
+  #github { display: none }
+  #profile { display: flex }
+  .utilities { gap: 3px }
+  nav button { font-size: 15px; gap: 5px }
+}
+@media (max-width: 345px) {
+  .brand img { width: 22px }
+  .topbar { padding-inline: 7px }
+  nav button { font-size: 14px }
+  nav button svg { width: 15px }
+}

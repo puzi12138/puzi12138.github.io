@@ -1,0 +1,414 @@
+{
+  "as_of": "2026-12-12",
+  "profile": "https://github.com/puzi12138",
+  "stars": 6,
+  "stats": {
+    "as_of": "2026-12-12",
+    "contributions": 997,
+    "current_streak": 14,
+    "longest_streak": 14,
+    "prs": 168,
+    "merged_prs": 121,
+    "commits": 357,
+    "issues": 26,
+    "streak_start": "2026-11-29",
+    "streak_end": "2026-12-12"
+  },
+  "projects": [
+    {
+      "name": "feiyu-bot",
+      "url": "https://github.com/puzi12138/feiyu-bot",
+      "url_zh": "https://github.com/puzi12138/feiyu-bot/blob/main/README.zh-CN.md",
+      "en": "Feiyu’s AstrBot extensions include a native QQ bridge, media tools, and notes on rebuilding the assistant from the public archive.",
+      "zh": "肥鱼的 AstrBot 扩展，包含 QQ 原生桥接、媒体处理工具和基于脱敏源码归档的重建说明。",
+      "group": "tools",
+      "stars": 0,
+      "language": "Python",
+      "updated_at": "2026-12-12T17:47:57Z"
+    },
+    {
+      "name": "white-dragon-pet-plus",
+      "url": "https://github.com/puzi12138/white-dragon-pet-plus",
+      "url_zh": "https://github.com/puzi12138/white-dragon-pet-plus/blob/main/README.zh-CN.md",
+      "en": "A Windows desktop pet tracks Codex quotas across Cockpit accounts and counts down to the next reset.",
+      "zh": "这只 Windows 桌宠会汇总 Cockpit 各账号的 Codex 额度，显示距下次重置还有多久。",
+      "group": "tools",
+      "stars": 0,
+      "language": "HTML",
+      "updated_at": "2026-12-12T17:48:07Z"
+    },
+    {
+      "name": "onboard-doctor",
+      "url": "https://github.com/puzi12138/onboard-doctor",
+      "url_zh": "https://github.com/puzi12138/onboard-doctor/blob/main/README.zh-CN.md",
+      "en": "Check a Python project’s setup instructions, metadata, tests, CI, and local documentation links without running its code.",
+      "zh": "不运行项目代码，即可检查 Python 项目的入门文档、元数据、测试、持续集成和本地文档链接。",
+      "group": "tools",
+      "stars": 0,
+      "language": "Python",
+      "updated_at": "2026-12-01T07:44:05Z"
+    },
+    {
+      "name": "data-asset-trust-and-value",
+      "url": "https://github.com/puzi12138/data-asset-trust-and-value",
+      "url_zh": "https://github.com/puzi12138/data-asset-trust-and-value/blob/main/README.zh-CN.md",
+      "en": "Tools for evaluating the quality of a dataset, the evidence behind it, and its value for a specific task.",
+      "zh": "评估数据质量、证据可信度和数据在特定任务下的实际价值。",
+      "group": "tools",
+      "stars": 1,
+      "language": "Python",
+      "updated_at": "2026-11-12T02:37:48Z"
+    },
+    {
+      "name": "math-research",
+      "url": "https://github.com/puzi12138/math-research",
+      "url_zh": "https://github.com/puzi12138/math-research/blob/main/README.zh-CN.md",
+      "en": "A bilingual catalog of mathematical questions, proofs, counterexamples, and open problems, with links to reproducible checks.",
+      "zh": "中英文数学课题目录，收录证明、反例和待解问题，并链接到可复算的核验材料。",
+      "group": "math",
+      "stars": 0,
+      "language": "Python",
+      "updated_at": "2026-12-01T02:01:15Z"
+    },
+    {
+      "name": "hook-length-bias-odd-partitions",
+      "url": "https://github.com/puzi12138/hook-length-bias-odd-partitions",
+      "url_zh": "https://github.com/puzi12138/hook-length-bias-odd-partitions/blob/main/README.zh-CN.md",
+      "en": "Among partitions of 13 into odd parts, hook length 11 occurs more often than 10, disproving the even hook-length bias conjecture.",
+      "zh": "在 13 的全部奇数部件分拆中，钩长 11 比钩长 10 多出现一次，否定了偶数钩长偏差猜想。",
+      "group": "math",
+      "stars": 0,
+      "language": "Python",
+      "updated_at": "2026-12-02T11:53:25Z"
+    },
+    {
+      "name": "k-bp-greedy-ratios",
+      "url": "https://github.com/puzi12138/k-bp-greedy-ratios",
+      "url_zh": "https://github.com/puzi12138/k-bp-greedy-ratios/blob/main/README.zh-CN.md",
+      "en": "Sharp worst-case ratios show how curvature and the number of labels affect greedy assignment under separate capacity constraints.",
+      "zh": "各标签分别限制容量时，贪心分配的精确最坏比揭示了曲率和标签数对算法表现的影响。",
+      "group": "math",
+      "stars": 0,
+      "language": "Python",
+      "updated_at": "2026-11-30T19:26:47Z"
+    },
+    {
+      "name": "alternating-cycle-clocks",
+      "url": "https://github.com/puzi12138/alternating-cycle-clocks",
+      "url_zh": "https://github.com/puzi12138/alternating-cycle-clocks/blob/main/README.zh-CN.md",
+      "en": "Alternating equal numbers of fast and slow exponential clocks maximizes the expected greedy independent set size on an even cycle.",
+      "zh": "偶环上快慢指数时钟各占一半时，交替排列使贪心独立集的期望大小最大。",
+      "group": "math",
+      "stars": 0,
+      "language": "Python",
+      "updated_at": "2026-11-30T19:23:12Z"
+    },
+    {
+      "name": "binary-single-wildcard-upcycles",
+      "url": "https://github.com/puzi12138/binary-single-wildcard-upcycles",
+      "url_zh": "https://github.com/puzi12138/binary-single-wildcard-upcycles/blob/main/README.zh-CN.md",
+      "en": "For orders at least two, binary single-wildcard upcycles exist exactly at powers of two starting at four.",
+      "zh": "当阶数至少为 2 时，二元单通配符环的可行阶数恰为 4、8、16 等不小于 4 的 2 的幂。",
+      "group": "math",
+      "stars": 0,
+      "language": "Python",
+      "updated_at": "2026-11-30T19:13:14Z"
+    },
+    {
+      "name": "consecutive-pattern-frequencies",
+      "url": "https://github.com/puzi12138/consecutive-pattern-frequencies",
+      "url_zh": "https://github.com/puzi12138/consecutive-pattern-frequencies/blob/main/README.zh-CN.md",
+      "en": "In random permutations avoiding consecutive 123, 132, and 312, patterns 213 and 231 each approach half of all windows.",
+      "zh": "在连续回避 123、132 和 312 的随机排列中，213 和 231 两种模式的窗口占比都趋于一半。",
+      "group": "math",
+      "stars": 0,
+      "language": "Python",
+      "updated_at": "2026-12-02T11:05:02Z"
+    },
+    {
+      "name": "digit-product-cycles",
+      "url": "https://github.com/puzi12138/digit-product-cycles",
+      "url_zh": "https://github.com/puzi12138/digit-product-cycles/blob/main/README.zh-CN.md",
+      "en": "An exact algorithm finds the largest integer on a decimal digit-product cycle for any prescribed multiplier bound.",
+      "zh": "给定乘数上限，精确求出能出现在十进制数位乘积循环中的最大整数。",
+      "group": "math",
+      "stars": 0,
+      "language": "Python",
+      "updated_at": "2026-12-02T11:50:44Z"
+    },
+    {
+      "name": "divisor-sum-peaks",
+      "url": "https://github.com/puzi12138/divisor-sum-peaks",
+      "url_zh": "https://github.com/puzi12138/divisor-sum-peaks/blob/main/README.zh-CN.md",
+      "en": "Sharp asymptotics locate the first integer whose divisor sum beats those at finitely many fixed shifts by a prescribed factor.",
+      "zh": "给定若干固定移位，因数和最早在哪里能同时超过各移位处因数和的指定倍数？这里给出精确渐近式。",
+      "group": "math",
+      "stars": 0,
+      "language": "Python",
+      "updated_at": "2026-11-30T19:23:11Z"
+    },
+    {
+      "name": "enclosing-triangle-stability",
+      "url": "https://github.com/puzi12138/enclosing-triangle-stability",
+      "url_zh": "https://github.com/puzi12138/enclosing-triangle-stability/blob/main/README.zh-CN.md",
+      "en": "Sharp bounds quantify how measurement errors affect the reconstruction of a convex body from rotated enclosing triangles.",
+      "zh": "用旋转外接三角形重建凸体时，测量误差会造成多大偏差？这里给出匹配的上下界。",
+      "group": "math",
+      "stars": 0,
+      "language": null,
+      "updated_at": "2026-12-03T08:17:57Z"
+    },
+    {
+      "name": "general-position-subset-sums",
+      "url": "https://github.com/puzi12138/general-position-subset-sums",
+      "url_zh": "https://github.com/puzi12138/general-position-subset-sums/blob/main/README.zh-CN.md",
+      "en": "The minimum number of distinct subset sums of n vectors in three-dimensional general position grows as n⁵.",
+      "zh": "三维空间中，若 n 个向量中任意三个都线性无关，不同子集和的最少个数为 n⁵ 量级。",
+      "group": "math",
+      "stars": 0,
+      "language": null,
+      "updated_at": "2026-12-02T11:03:20Z"
+    },
+    {
+      "name": "half-distance-walk-on-spheres",
+      "url": "https://github.com/puzi12138/half-distance-walk-on-spheres",
+      "url_zh": "https://github.com/puzi12138/half-distance-walk-on-spheres/blob/main/README.zh-CN.md",
+      "en": "For half-distance walks on bounded C¹ domains, normalized step counts have a Gaussian limit in dimensions two through five.",
+      "zh": "在二至五维有界 C¹ 区域中，半距离球面游走到达边界附近所需的步数经归一化后服从高斯极限。",
+      "group": "math",
+      "stars": 0,
+      "language": null,
+      "updated_at": "2026-12-01T08:56:10Z"
+    },
+    {
+      "name": "nearest-predecessor-root-degree",
+      "url": "https://github.com/puzi12138/nearest-predecessor-root-degree",
+      "url_zh": "https://github.com/puzi12138/nearest-predecessor-root-degree/blob/main/README.zh-CN.md",
+      "en": "The degree probabilities at the origin of the nearest-predecessor tree on the integer line decay geometrically with ratio √2 − 1.",
+      "zh": "整数线上最近前驱树的原点度数分布中，点概率渐近按公比 √2 − 1 几何衰减。",
+      "group": "math",
+      "stars": 0,
+      "language": null,
+      "updated_at": "2026-12-02T11:27:34Z"
+    },
+    {
+      "name": "permutation-penney-rotation",
+      "url": "https://github.com/puzi12138/permutation-penney-rotation",
+      "url_zh": "https://github.com/puzi12138/permutation-penney-rotation/blob/main/README.zh-CN.md",
+      "en": "A sharp asymptotic formula gives the smallest winning advantage of a cyclic rotation in Penney’s game for permutations.",
+      "zh": "在排列版 Penney 游戏中，用循环移位回应先手时，最小胜率优势有精确的渐近公式。",
+      "group": "math",
+      "stars": 0,
+      "language": null,
+      "updated_at": "2026-11-30T19:13:06Z"
+    },
+    {
+      "name": "polygon-width-convex-order",
+      "url": "https://github.com/puzi12138/polygon-width-convex-order",
+      "url_zh": "https://github.com/puzi12138/polygon-width-convex-order/blob/main/README.zh-CN.md",
+      "en": "For fixed perimeter and side count, exactly the Reinhardt polygons minimize every expected convex loss of random width.",
+      "zh": "固定周长和边数时，恰好是 Reinhardt 多边形能让随机投影宽度的所有凸损失同时最小。",
+      "group": "math",
+      "stars": 0,
+      "language": "Python",
+      "updated_at": "2026-12-01T06:35:37Z"
+    },
+    {
+      "name": "reversible-walk-hitting-times",
+      "url": "https://github.com/puzi12138/reversible-walk-hitting-times",
+      "url_zh": "https://github.com/puzi12138/reversible-walk-hitting-times/blob/main/README.zh-CN.md",
+      "en": "Continuous-time reversible walks have infinitely divisible hitting times for all positive weights exactly when no simple cycle exceeds four edges.",
+      "zh": "对连续时间可逆随机游走，所有正权重下的首次命中时间都无限可分，当且仅当图中每个简单环至多有四条边。",
+      "group": "math",
+      "stars": 0,
+      "language": null,
+      "updated_at": "2026-12-02T13:21:25Z"
+    },
+    {
+      "name": "sparse-blackwell-dominance",
+      "url": "https://github.com/puzi12138/sparse-blackwell-dominance",
+      "url_zh": "https://github.com/puzi12138/sparse-blackwell-dominance/blob/main/README.zh-CN.md",
+      "en": "A finite test for eventual Blackwell dominance compares binary experiments on a geometric likelihood-ratio grid with shared support endpoints.",
+      "zh": "当两种二状态实验的似然比落在同一等比网格且支撑端点相同时，有限判据可确定重复实验的最终 Blackwell 支配关系。",
+      "group": "math",
+      "stars": 0,
+      "language": "TeX",
+      "updated_at": "2026-12-01T01:30:35Z"
+    },
+    {
+      "name": "toeplitz-sos-bandwidth",
+      "url": "https://github.com/puzi12138/toeplitz-sos-bandwidth",
+      "url_zh": "https://github.com/puzi12138/toeplitz-sos-bandwidth/blob/main/README.zh-CN.md",
+      "en": "The normalized sum-of-squares bandwidth for the real Toeplitz Böttcher–Wenzel form converges, but its exact limit remains open.",
+      "zh": "实 Toeplitz 矩阵的 Böttcher–Wenzel 型的归一化平方和带宽已证明收敛，极限的精确值仍待确定。",
+      "group": "math",
+      "stars": 0,
+      "language": "Python",
+      "updated_at": "2026-12-02T11:15:00Z"
+    },
+    {
+      "name": "tree-simultaneous-optimal-transport",
+      "url": "https://github.com/puzi12138/tree-simultaneous-optimal-transport",
+      "url_zh": "https://github.com/puzi12138/tree-simultaneous-optimal-transport/blob/main/README.zh-CN.md",
+      "en": "Exact Helly numbers determine how many distributions suffice to test simultaneous pairwise optimal transport on trees of bounded degree.",
+      "zh": "树的最大度数如何决定检验两两最优运输能否同时实现所需的分布个数？这里给出精确的 Helly 数。",
+      "group": "math",
+      "stars": 0,
+      "language": "HTML",
+      "updated_at": "2026-12-01T01:21:26Z"
+    },
+    {
+      "name": "unicyclic-target-pebbling",
+      "url": "https://github.com/puzi12138/unicyclic-target-pebbling",
+      "url_zh": "https://github.com/puzi12138/unicyclic-target-pebbling/blob/main/README.zh-CN.md",
+      "en": "Exact formulas determine target pebbling numbers and all largest failing configurations on connected graphs with one cycle.",
+      "zh": "对只有一个环的连通图，精确求出目标移石数，并刻画所有石子总数最多的失败摆法。",
+      "group": "math",
+      "stars": 0,
+      "language": "Python",
+      "updated_at": "2026-12-03T09:33:30Z"
+    },
+    {
+      "name": "unique-six-slot-digit-equation",
+      "url": "https://github.com/puzi12138/unique-six-slot-digit-equation",
+      "url_zh": "https://github.com/puzi12138/unique-six-slot-digit-equation/blob/main/README.zh-CN.md",
+      "en": "A six-slot equation using exactly three distinct digits has a unique solution, verified by proof and exhaustive search.",
+      "zh": "一道六格数字方程要求恰好使用三种不同的数字，文中用数学证明和穷举复核了答案的唯一性。",
+      "group": "math",
+      "stars": 0,
+      "language": "Python",
+      "updated_at": "2026-12-02T11:51:18Z"
+    },
+    {
+      "name": "puzi12138",
+      "url": "https://github.com/puzi12138/puzi12138",
+      "url_zh": "https://github.com/puzi12138/puzi12138/blob/main/README.zh-CN.md",
+      "en": "An animated riverside street with a night stall, a contribution calendar, and a puzzle in the mailbox.",
+      "zh": "月湾街的像素夜市、会动的贡献日历，还有一封藏在信箱里的谜题。",
+      "group": "games",
+      "stars": 0,
+      "language": "Python",
+      "updated_at": "2026-12-12T17:51:33Z"
+    },
+    {
+      "name": "CUSGA-OF-KAIBAI",
+      "url": "https://github.com/puzi12138/CUSGA-OF-KAIBAI",
+      "url_zh": "https://github.com/puzi12138/CUSGA-OF-KAIBAI/blob/main/README.zh-CN.md",
+      "en": "Game design notes, artwork, and music from Team Kaibai’s CUSGA project.",
+      "zh": "开摆团队的 CUSGA 游戏项目，收录角色与剧情设定、美术素材和配乐。",
+      "group": "games",
+      "stars": 5,
+      "language": null,
+      "updated_at": "2026-12-12T17:47:45Z"
+    },
+    {
+      "name": "CSUGAMES",
+      "url": "https://github.com/puzi12138/CSUGAMES",
+      "url_zh": "https://github.com/puzi12138/CSUGAMES/blob/main/README.zh-CN.md",
+      "en": "The original CSUGAMES motto.",
+      "zh": "CSUGAMES 的最初口号。",
+      "group": "games",
+      "stars": 0,
+      "language": null,
+      "updated_at": "2026-12-12T17:47:36Z"
+    }
+  ],
+  "prs": [
+    {
+      "repo": "ProofMesh-org/proofmesh-web",
+      "number": 80,
+      "title": "feat(web): 增加公开新手指南与首次访问引导",
+      "url": "https://github.com/ProofMesh-org/proofmesh-web/pull/80",
+      "state": "merged",
+      "updated_at": "2026-12-12T13:01:59Z"
+    },
+    {
+      "repo": "ProofMesh-org/proofmesh-web",
+      "number": 78,
+      "title": "feat(admin): 支持按成员 ID 搜索令牌、邀请码和绑定成员",
+      "url": "https://github.com/ProofMesh-org/proofmesh-web/pull/78",
+      "state": "merged",
+      "updated_at": "2026-12-12T13:01:50Z"
+    },
+    {
+      "repo": "ProofMesh-org/proofmesh-web",
+      "number": 77,
+      "title": "feat(web): 增加网站反馈入口和 QQ 群号复制",
+      "url": "https://github.com/ProofMesh-org/proofmesh-web/pull/77",
+      "state": "merged",
+      "updated_at": "2026-12-12T12:59:52Z"
+    },
+    {
+      "repo": "markedjs/marked",
+      "number": 4374,
+      "title": "docs(demo): keep the editor usable when optional Markdown files fail",
+      "url": "https://github.com/markedjs/marked/pull/4374",
+      "state": "merged",
+      "updated_at": "2026-12-12T07:30:17Z"
+    },
+    {
+      "repo": "markedjs/marked",
+      "number": 4373,
+      "title": "docs(demo): keep malformed permalinks usable",
+      "url": "https://github.com/markedjs/marked/pull/4373",
+      "state": "merged",
+      "updated_at": "2026-12-12T07:29:26Z"
+    },
+    {
+      "repo": "markedjs/marked",
+      "number": 4368,
+      "title": "docs(demo): show an error when the parser fails to load",
+      "url": "https://github.com/markedjs/marked/pull/4368",
+      "state": "merged",
+      "updated_at": "2026-12-12T07:28:07Z"
+    },
+    {
+      "repo": "ProofMesh-org/ProofMesh",
+      "number": 558,
+      "title": "fix(bench): 统计完整响应延迟并区分正文断流",
+      "url": "https://github.com/ProofMesh-org/ProofMesh/pull/558",
+      "state": "merged",
+      "updated_at": "2026-12-12T06:49:35Z"
+    },
+    {
+      "repo": "ProofMesh-org/ProofMesh",
+      "number": 557,
+      "title": "ci(image): 在候选和提升摘要中列出参与者镜像的分架构 digest",
+      "url": "https://github.com/ProofMesh-org/ProofMesh/pull/557",
+      "state": "merged",
+      "updated_at": "2026-12-12T06:40:16Z"
+    },
+    {
+      "repo": "jlcodes99/cockpit-tools",
+      "number": 3624,
+      "title": "fix(codex): derive missing compact limits in catalog templates",
+      "url": "https://github.com/jlcodes99/cockpit-tools/pull/3624",
+      "state": "open",
+      "updated_at": "2026-12-12T06:25:24Z"
+    },
+    {
+      "repo": "ProofMesh-org/ProofMesh",
+      "number": 518,
+      "title": "docs(host): 明确预发回退的目标、计时与状态读回",
+      "url": "https://github.com/ProofMesh-org/ProofMesh/pull/518",
+      "state": "merged",
+      "updated_at": "2026-12-12T01:39:31Z"
+    },
+    {
+      "repo": "alecthomas/kong",
+      "number": 696,
+      "title": "fix: preserve unknown options in positional passthrough",
+      "url": "https://github.com/alecthomas/kong/pull/696",
+      "state": "open",
+      "updated_at": "2026-12-11T22:32:20Z"
+    },
+    {
+      "repo": "markedjs/marked",
+      "number": 4364,
+      "title": "fix: allow tabs in GFM table delimiter rows",
+      "url": "https://github.com/markedjs/marked/pull/4364",
+      "state": "open",
+      "updated_at": "2026-12-11T22:00:14Z"
+    }
+  ]
+}
