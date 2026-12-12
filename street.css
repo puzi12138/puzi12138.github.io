@@ -8,7 +8,6 @@
   --sky: #0b1d32; --panel: #102b43; --selected: #1a4256;
   --edge: #32637b; --line: #204359; --ink: #ffefcc; --soft: #b6d6de;
   --gold: #ffcf82; --jade: #89ead7; --dark: #071422; --beam: #488a90;
-  --light: transparent; --tone: none;
   font: 18px/1.4 Bay, monospace;
   background: var(--sky); color: var(--ink);
 }
@@ -20,15 +19,11 @@
 }
 :root[data-time=dawn] {
   --sky: #fff0d8; --selected: #f5d7b7; --line: #dabfa6; --beam: #af745c;
-  --tone: sepia(.24) saturate(1.04);
-  --light: linear-gradient(160deg, #ffa68963, #ffd99127 45%, #cc78911c);
 }
 :root[data-time=dusk] {
-  --sky: #2b233e; --panel: #382c49; --selected: #573955; --edge: #855777;
-  --line: #583b5c; --ink: #fff0dd; --soft: #ebc8da; --beam: #c28183;
-  --jade: #9beaeb;
-  --tone: sepia(.17) hue-rotate(-13deg) brightness(1.13);
-  --light: linear-gradient(167deg, #ff87548a 0%,#e7698938 32%,#ae488517 70%,#6225852b);
+  --sky: #192939; --panel: #223648; --selected: #30485b; --edge: #537285;
+  --line: #3c566c; --ink: #fff0dd; --soft: #c0d1de; --beam: #7792a0;
+  --jade: #acd8ce; --gold: #f5d19d;
 }
 * { box-sizing: border-box }
 html { scrollbar-color: var(--beam) var(--sky) }
@@ -61,18 +56,18 @@ body { position: relative; background: #071a33; color: #fff4d1; --gutter: clamp(
   isolation: isolate; overflow: hidden;
 }
 @media (min-aspect-ratio: 2/1) {
-  #shops { width: 100%; height: min(50vw, 119%); top: 50%; transform: translateY(-50%) }
+  #shops { width: 100%; height: min(50vw, 108%) }
 }
-.landscape, .landscape img, .landscape::after {
+.landscape, .landscape img {
   position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; display: block;
 }
-.landscape img { filter: var(--tone) }
+.landscape img { object-fit: fill }
 .landscape .error { position: absolute; top: 45%; left: 50%; transform: translateX(-50%); text-decoration: underline; pointer-events: auto; z-index: 6 }
-.landscape::after { content: ""; background: var(--light); mix-blend-mode: screen }
+#shops canvas:not(.ambient) { filter: saturate(.64) brightness(.90) }
 [data-time=night] #shops::after {
   content: ""; pointer-events: none; position: absolute; inset: -90px 0 0;
   background: url("assets/rain.svg") repeat; background-size: 180px 90px;
-  animation: showers 1.1s linear infinite; opacity: .34;
+  animation: showers 1.4s linear infinite; opacity: .15;
 }
 @keyframes showers { to { transform: translateY(90px) } }
 body[data-paused=true] #shops::after { display: none }
@@ -86,7 +81,8 @@ body > header, footer {
 body > header {
   top: 0; padding-top: max(clamp(16px,2.4vh,34px),env(safe-area-inset-top));
   padding-bottom: min(9vh,100px); align-items: flex-start;
-  background: linear-gradient(180deg, #02162db0, #0719343b 55%, transparent);
+  background: radial-gradient(ellipse 29% 100% at 0 0, #091728ac, transparent),
+              radial-gradient(ellipse 24% 87% at 100% 0, #09172860, transparent);
 }
 body > header > .utilities, footer button { pointer-events: auto }
 body > header button, footer button { color: #fff4d1 }
@@ -139,7 +135,7 @@ footer button { min-height: 42px; padding: 5px 15px; text-shadow: inherit; white
   background: radial-gradient(ellipse at 50% 57%, #fff4b658, transparent 71%);
   transition: opacity .24s; opacity: 0;
 }
-.door i { top: var(--aim-y); left: var(--aim-x); transform: translate(-50%,-50%); filter: drop-shadow(0 0 6px #ffeb86) drop-shadow(0 0 3px #154c5c) }
+.door i { top: var(--aim-y); left: var(--aim-x); transform: translate(-50%,-50%); opacity: .76; filter: drop-shadow(0 0 4px #ffe3b9) drop-shadow(0 0 2px #314352) }
 .door i::after, .door i::before {
   display: block; content: ""; width: clamp(14px,1.7vw,30px); aspect-ratio: 1; background: #fffdd5;
   clip-path: polygon(43% 0,57% 0,57% 28%,72% 28%,72% 43%,100% 43%,100% 57%,72% 57%,72% 72%,57% 72%,57% 100%,43% 100%,43% 72%,28% 72%,28% 57%,0 57%,0 43%,28% 43%,28% 28%,43% 28%);
@@ -204,18 +200,20 @@ body[data-paused=true] #secret.pet span { animation: none; opacity: 1; transform
 #calendar img { width: 100%; display: block }
 .facts { display: flex; flex-wrap: wrap; gap: 8px 20px; margin-bottom: 16px; color: var(--jade) }
 @media (max-width: 920px) {
-  #whisper { display: none }
+  #whisper, #tag { display: none }
   body { --gutter: 16px }
   .brand { gap: 7px }
   .utilities { gap: 0 }
   footer button { font-size: 16px; padding: 4px 11px }
 }
+@media (max-width: 760px) {
+  /* Leave the snowy ridge clear in the narrow central crop. */
+  .brand h1 { position: absolute; clip-path: inset(50%); width: 1px; height: 1px; overflow: hidden }
+}
 @media (max-width: 580px) {
   body { --gutter: 12px }
   .brand { gap: 6px }
-  .brand img { width: 28px }
-  h1 { font-size: clamp(16px,4.7vw,22px); letter-spacing: 0 }
-  #tag { display: none }
+  .brand img { width: 30px }
   .utilities { padding: 0 4px; gap: 1px }
   .utilities > * { font-size: 16px; min-width: 34px; min-height: 38px }
   .utilities svg { width: 18px }

@@ -109,18 +109,17 @@ async function source(file, freeze) {
 function scene() {
   const v = ++version;
   period = lighting === 'auto' ? timeNow() : lighting;
-  const tone = ['day','dawn'].includes(period) ? 'day' : 'night';
   root.dataset.time = period;
   document.body.dataset.paused = String(paused);
   document.querySelector('meta[name=theme-color]').content = getComputedStyle(root).getPropertyValue('--sky').trim();
   words();
   const current = $('front').firstChild;
-  const img = current?.dataset.tone === tone ? current : new Image();
-  img.alt = t('A riverside promenade with a telescope above the bookshop, a steaming soup pot, a ginger cat, an old computer and a red mailbox.',
-    '河边的石板路串起书屋、夜食小摊和一家摆着旧电脑的小店。橘猫坐在锅旁，街角有个红信箱。');
+  const img = current?.dataset.tone === period ? current : new Image();
+  img.alt = t('A snow-capped mountain rises beyond the riverside shops. A telescope, a steaming soup pot, a ginger cat, an old computer and a red mailbox line the street.',
+    '雪山下的河畔街景。书屋顶上有一架望远镜，橘猫守着一锅热汤，隔壁有台旧电脑，街角立着红信箱。');
   img.fetchPriority = 'high';
-  img.dataset.tone = tone;
-  if (!img.src) img.src = 'assets/panorama-'+tone+'.webp';
+  img.dataset.tone = period;
+  if (!img.src) img.src = 'assets/panorama-'+period+'.webp?v=3';
   img.decode().then(() => {
     if (v !== version) return;
     if (img !== current) $('front').replaceChildren(img);

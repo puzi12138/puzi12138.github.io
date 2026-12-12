@@ -28,9 +28,8 @@
     return tile;
   }
   const pearl = brush('255,252,241');
-  const gold = brush('255,195,78');
-  const blue = brush('158,225,255');
-  const rose = brush('255,161,213');
+  const gold = brush('243,207,161');
+  const blue = brush('165,193,218');
   function dab(tile, x, y, w, h, alpha) {
     ctx.globalAlpha = alpha;
     ctx.drawImage(tile, x - w, y - h, 2 * w, 2 * h);
@@ -54,16 +53,17 @@
   const lamps = [[70, 400, 54], [178, 466, 33], [569, 462, 35], [749, 495, 38],
     [877, 270, 32], [960, 270, 30], [1001, 491, 24], [1207, 469, 38],
     [1363, 469, 36], [1588, 420, 51]];
-  const stars = [[396, 19], [540, 20], [652, 103], [770, 54], [844, 19],
-    [943, 116], [1005, 28], [1116, 52], [1135, 102], [1247, 46], [1344, 78], [1384, 44]];
-  function lights(t, night) {
+  const stars = [[394, 48], [473, 33], [860, 36], [930, 35], [1071, 28],
+    [1142, 92], [1250, 29], [1271, 103], [1316, 42], [1392, 10]];
+  function lights(t, period) {
+    const amount = {day: 0, dawn: .25, dusk: .48, night: .86}[period];
     lamps.forEach(([x, y, radius], i) => {
       const waver = .5 + .31 * Math.sin(t * 1.6 + i * 5) + .19 * Math.sin(t * 2.55 + i);
-      dab(gold, x, y, radius, radius, night * (.035 + waver * .13));
+      dab(gold, x, y, radius, radius, amount * (.035 + waver * .10));
     });
-    if (!night) return;
+    if (period !== 'night') return;
     stars.forEach(([x, y], i) => {
-      const pulse = (.5 + .5 * Math.cos(t * (1.1 + i * .073) + i * 2.4)) ** 5 * night;
+      const pulse = (.5 + .5 * Math.cos(t * (.72 + i * .045) + i * 2.4)) ** 5 * .6;
       if (pulse < .025) return;
       dab(blue, x, y, 14, 14, pulse * .48);
       dab(pearl, x, y, 2, 5 + pulse * 6, pulse);
@@ -72,9 +72,9 @@
   }
 
   // Each group follows an existing column of reflected colour, below the stone quay.
-  const columns = [[74, gold], [160, rose], [233, gold], [322, gold], [405, blue],
-    [515, rose], [651, gold], [765, gold], [886, gold], [968, rose], [1042, gold],
-    [1135, blue], [1210, rose], [1279, blue], [1342, gold], [1463, rose], [1539, rose], [1598, gold]];
+  const columns = [[74, gold], [167, blue], [322, gold], [506, blue], [659, gold],
+    [752, gold], [899, gold], [1042, gold], [1153, blue], [1210, gold], [1342, gold],
+    [1452, blue], [1598, gold]];
   function water(t, night) {
     columns.forEach(([center, colour], i) => {
       for (let j = 0; j < 9; ++j) {
@@ -82,7 +82,7 @@
         const y = 797 + (j * 43 + i * 37) % 140;
         const x = center + 21 * Math.sin(phase) + 7 * Math.sin(t * .82 + y);
         const crest = .5 + .5 * Math.sin(t * 1.95 + phase + y * .12);
-        const alpha = crest * crest * (.44 + night * .16);
+        const alpha = crest * crest * (.15 + night * .08);
         if (alpha < .035) continue;
         const width = 5 + 11 * crest + 3 * Math.cos(i + j);
         dab(colour, x, y, width, 2.2, alpha);
@@ -98,7 +98,7 @@
     const night = period === 'night' ? 1 : period === 'dusk' ? .62 : 0;
     ctx.clearRect(0, 0, canvas.width, canvas.height);
     steam(time);
-    lights(time, night);
+    lights(time, period);
     water(time, night);
   }
   function tick(now) {
