@@ -1,18 +1,18 @@
 {
-  "as_of": "2026-12-12",
+  "as_of": "2026-12-14",
   "profile": "https://github.com/puzi12138",
   "stars": 6,
   "stats": {
-    "as_of": "2026-12-12",
-    "contributions": 997,
-    "current_streak": 14,
-    "longest_streak": 14,
-    "prs": 168,
-    "merged_prs": 121,
-    "commits": 357,
-    "issues": 26,
+    "as_of": "2026-12-14",
+    "contributions": 1061,
+    "current_streak": 15,
+    "longest_streak": 15,
+    "prs": 184,
+    "merged_prs": 150,
+    "commits": 415,
+    "issues": 28,
     "streak_start": "2026-11-29",
-    "streak_end": "2026-12-12"
+    "streak_end": "2026-12-13"
   },
   "projects": [
     {
@@ -322,104 +322,115 @@
       "stars": 0,
       "language": null,
       "updated_at": "2026-12-12T17:47:36Z"
+    },
+    {
+      "name": "team-shop-price-monitor",
+      "url": "https://github.com/puzi12138/team-shop-price-monitor",
+      "url_zh": "https://github.com/puzi12138/team-shop-price-monitor",
+      "en": "Windows desktop price tracker for ChatGPT Team and Plus, with price history and email alerts.",
+      "zh": "Windows desktop price tracker for ChatGPT Team and Plus, with price history and email alerts.",
+      "group": "other",
+      "stars": 0,
+      "language": "Python",
+      "updated_at": "2026-12-13T22:06:37Z"
     }
   ],
   "prs": [
     {
       "repo": "ProofMesh-org/proofmesh-web",
-      "number": 80,
-      "title": "feat(web): 增加公开新手指南与首次访问引导",
-      "url": "https://github.com/ProofMesh-org/proofmesh-web/pull/80",
+      "number": 107,
+      "title": "fix(workbench): 从当前任务的列表同步子页签计数",
+      "url": "https://github.com/ProofMesh-org/proofmesh-web/pull/107",
       "state": "merged",
-      "updated_at": "2026-12-12T13:01:59Z"
+      "updated_at": "2026-12-14T07:04:41Z"
     },
     {
       "repo": "ProofMesh-org/proofmesh-web",
-      "number": 78,
-      "title": "feat(admin): 支持按成员 ID 搜索令牌、邀请码和绑定成员",
-      "url": "https://github.com/ProofMesh-org/proofmesh-web/pull/78",
+      "number": 106,
+      "title": "fix(join): 正式站首页和接入向导使用 /client/v3/ 短安装链接",
+      "url": "https://github.com/ProofMesh-org/proofmesh-web/pull/106",
       "state": "merged",
-      "updated_at": "2026-12-12T13:01:50Z"
-    },
-    {
-      "repo": "ProofMesh-org/proofmesh-web",
-      "number": 77,
-      "title": "feat(web): 增加网站反馈入口和 QQ 群号复制",
-      "url": "https://github.com/ProofMesh-org/proofmesh-web/pull/77",
-      "state": "merged",
-      "updated_at": "2026-12-12T12:59:52Z"
+      "updated_at": "2026-12-14T07:03:14Z"
     },
     {
       "repo": "markedjs/marked",
-      "number": 4374,
-      "title": "docs(demo): keep the editor usable when optional Markdown files fail",
-      "url": "https://github.com/markedjs/marked/pull/4374",
+      "number": 4396,
+      "title": "docs: show copy success only after the clipboard write succeeds",
+      "url": "https://github.com/markedjs/marked/pull/4396",
       "state": "merged",
-      "updated_at": "2026-12-12T07:30:17Z"
+      "updated_at": "2026-12-14T03:50:33Z"
     },
     {
       "repo": "markedjs/marked",
-      "number": 4373,
-      "title": "docs(demo): keep malformed permalinks usable",
-      "url": "https://github.com/markedjs/marked/pull/4373",
+      "number": 4397,
+      "title": "docs(demo): keep the preview updating when history.replaceState throws",
+      "url": "https://github.com/markedjs/marked/pull/4397",
       "state": "merged",
-      "updated_at": "2026-12-12T07:29:26Z"
+      "updated_at": "2026-12-14T03:48:22Z"
     },
     {
       "repo": "markedjs/marked",
-      "number": 4368,
-      "title": "docs(demo): show an error when the parser fails to load",
-      "url": "https://github.com/markedjs/marked/pull/4368",
+      "number": 4398,
+      "title": "docs: restore legacy Markdown links and their section anchors",
+      "url": "https://github.com/markedjs/marked/pull/4398",
       "state": "merged",
-      "updated_at": "2026-12-12T07:28:07Z"
+      "updated_at": "2026-12-14T03:43:24Z"
     },
     {
       "repo": "ProofMesh-org/ProofMesh",
-      "number": 558,
-      "title": "fix(bench): 统计完整响应延迟并区分正文断流",
-      "url": "https://github.com/ProofMesh-org/ProofMesh/pull/558",
+      "number": 708,
+      "title": "fix(mcp): 恢复按记录检索失败历史与游标分页",
+      "url": "https://github.com/ProofMesh-org/ProofMesh/pull/708",
       "state": "merged",
-      "updated_at": "2026-12-12T06:49:35Z"
+      "updated_at": "2026-12-14T00:04:59Z"
     },
     {
       "repo": "ProofMesh-org/ProofMesh",
-      "number": 557,
-      "title": "ci(image): 在候选和提升摘要中列出参与者镜像的分架构 digest",
-      "url": "https://github.com/ProofMesh-org/ProofMesh/pull/557",
+      "number": 707,
+      "title": "fix(mcp): 让 get_model_tiers 应用 Host 的全局和成员分级规则",
+      "url": "https://github.com/ProofMesh-org/ProofMesh/pull/707",
       "state": "merged",
-      "updated_at": "2026-12-12T06:40:16Z"
+      "updated_at": "2026-12-14T00:04:53Z"
+    },
+    {
+      "repo": "actava-ai/lattice",
+      "number": 4,
+      "title": "fix: propagate Go test failures through make test",
+      "url": "https://github.com/actava-ai/lattice/pull/4",
+      "state": "open",
+      "updated_at": "2026-12-13T22:16:14Z"
+    },
+    {
+      "repo": "actava-ai/lattice",
+      "number": 3,
+      "title": "fix(campaign): preserve minus signs in result headlines and report titles",
+      "url": "https://github.com/actava-ai/lattice/pull/3",
+      "state": "open",
+      "updated_at": "2026-12-13T22:16:14Z"
     },
     {
       "repo": "jlcodes99/cockpit-tools",
-      "number": 3624,
-      "title": "fix(codex): derive missing compact limits in catalog templates",
-      "url": "https://github.com/jlcodes99/cockpit-tools/pull/3624",
-      "state": "open",
-      "updated_at": "2026-12-12T06:25:24Z"
-    },
-    {
-      "repo": "ProofMesh-org/ProofMesh",
-      "number": 518,
-      "title": "docs(host): 明确预发回退的目标、计时与状态读回",
-      "url": "https://github.com/ProofMesh-org/ProofMesh/pull/518",
+      "number": 3580,
+      "title": "fix(codex): clarify recovery when an oversized conversation cannot compact",
+      "url": "https://github.com/jlcodes99/cockpit-tools/pull/3580",
       "state": "merged",
-      "updated_at": "2026-12-12T01:39:31Z"
+      "updated_at": "2026-12-13T18:40:55Z"
     },
     {
-      "repo": "alecthomas/kong",
-      "number": 696,
-      "title": "fix: preserve unknown options in positional passthrough",
-      "url": "https://github.com/alecthomas/kong/pull/696",
-      "state": "open",
-      "updated_at": "2026-12-11T22:32:20Z"
+      "repo": "jlcodes99/cockpit-tools",
+      "number": 3654,
+      "title": "fix(updater): 区分 Linux deb 更新的系统授权与实际安装",
+      "url": "https://github.com/jlcodes99/cockpit-tools/pull/3654",
+      "state": "merged",
+      "updated_at": "2026-12-13T18:40:55Z"
     },
     {
-      "repo": "markedjs/marked",
-      "number": 4364,
-      "title": "fix: allow tabs in GFM table delimiter rows",
-      "url": "https://github.com/markedjs/marked/pull/4364",
-      "state": "open",
-      "updated_at": "2026-12-11T22:00:14Z"
+      "repo": "jlcodes99/cockpit-tools",
+      "number": 3585,
+      "title": "fix(logs): keep log data scoped to the selected file",
+      "url": "https://github.com/jlcodes99/cockpit-tools/pull/3585",
+      "state": "merged",
+      "updated_at": "2026-12-13T18:40:55Z"
     }
   ]
 }
