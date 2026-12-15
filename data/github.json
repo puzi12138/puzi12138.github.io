@@ -1,18 +1,18 @@
 {
-  "as_of": "2026-12-14",
+  "as_of": "2026-12-15",
   "profile": "https://github.com/puzi12138",
   "stars": 6,
   "stats": {
-    "as_of": "2026-12-14",
-    "contributions": 1061,
-    "current_streak": 15,
-    "longest_streak": 15,
-    "prs": 184,
-    "merged_prs": 150,
-    "commits": 415,
-    "issues": 28,
+    "as_of": "2026-12-15",
+    "contributions": 1086,
+    "current_streak": 16,
+    "longest_streak": 16,
+    "prs": 186,
+    "merged_prs": 159,
+    "commits": 436,
+    "issues": 30,
     "streak_start": "2026-11-29",
-    "streak_end": "2026-12-13"
+    "streak_end": "2026-12-14"
   },
   "projects": [
     {
@@ -337,6 +337,70 @@
   ],
   "prs": [
     {
+      "repo": "markedjs/marked",
+      "number": 4364,
+      "title": "fix: allow tabs in GFM table delimiter rows",
+      "url": "https://github.com/markedjs/marked/pull/4364",
+      "state": "open",
+      "updated_at": "2026-12-15T09:01:05Z"
+    },
+    {
+      "repo": "jlcodes99/cockpit-tools",
+      "number": 3703,
+      "title": "fix(ui): 主窗口隐藏时释放滚动条扫描队列中的旧节点",
+      "url": "https://github.com/jlcodes99/cockpit-tools/pull/3703",
+      "state": "merged",
+      "updated_at": "2026-12-15T07:45:35Z"
+    },
+    {
+      "repo": "markedjs/marked",
+      "number": 4367,
+      "title": "fix(cli): handle closed stdout pipes",
+      "url": "https://github.com/markedjs/marked/pull/4367",
+      "state": "merged",
+      "updated_at": "2026-12-15T02:56:45Z"
+    },
+    {
+      "repo": "markedjs/marked",
+      "number": 4362,
+      "title": "fix(cli): show bundled help when man exits unsuccessfully",
+      "url": "https://github.com/markedjs/marked/pull/4362",
+      "state": "merged",
+      "updated_at": "2026-12-15T02:50:00Z"
+    },
+    {
+      "repo": "markedjs/marked",
+      "number": 4351,
+      "title": "fix: end GFM tables before ordered lists",
+      "url": "https://github.com/markedjs/marked/pull/4351",
+      "state": "merged",
+      "updated_at": "2026-12-15T02:47:02Z"
+    },
+    {
+      "repo": "markedjs/marked",
+      "number": 4344,
+      "title": "fix(cli): report non-Error configuration failures",
+      "url": "https://github.com/markedjs/marked/pull/4344",
+      "state": "merged",
+      "updated_at": "2026-12-15T02:44:39Z"
+    },
+    {
+      "repo": "jlcodes99/cockpit-tools",
+      "number": 3695,
+      "title": "fix(windows): recreate the main window on reopen after WebView2 browser exit",
+      "url": "https://github.com/jlcodes99/cockpit-tools/pull/3695",
+      "state": "merged",
+      "updated_at": "2026-12-15T01:35:10Z"
+    },
+    {
+      "repo": "jlcodes99/cockpit-tools",
+      "number": 3612,
+      "title": "fix(2fa): reject unsupported vault code settings",
+      "url": "https://github.com/jlcodes99/cockpit-tools/pull/3612",
+      "state": "merged",
+      "updated_at": "2026-12-14T14:57:20Z"
+    },
+    {
       "repo": "ProofMesh-org/proofmesh-web",
       "number": 107,
       "title": "fix(workbench): 从当前任务的列表同步子页签计数",
@@ -367,70 +431,6 @@
       "url": "https://github.com/markedjs/marked/pull/4397",
       "state": "merged",
       "updated_at": "2026-12-14T03:48:22Z"
-    },
-    {
-      "repo": "markedjs/marked",
-      "number": 4398,
-      "title": "docs: restore legacy Markdown links and their section anchors",
-      "url": "https://github.com/markedjs/marked/pull/4398",
-      "state": "merged",
-      "updated_at": "2026-12-14T03:43:24Z"
-    },
-    {
-      "repo": "ProofMesh-org/ProofMesh",
-      "number": 708,
-      "title": "fix(mcp): 恢复按记录检索失败历史与游标分页",
-      "url": "https://github.com/ProofMesh-org/ProofMesh/pull/708",
-      "state": "merged",
-      "updated_at": "2026-12-14T00:04:59Z"
-    },
-    {
-      "repo": "ProofMesh-org/ProofMesh",
-      "number": 707,
-      "title": "fix(mcp): 让 get_model_tiers 应用 Host 的全局和成员分级规则",
-      "url": "https://github.com/ProofMesh-org/ProofMesh/pull/707",
-      "state": "merged",
-      "updated_at": "2026-12-14T00:04:53Z"
-    },
-    {
-      "repo": "actava-ai/lattice",
-      "number": 4,
-      "title": "fix: propagate Go test failures through make test",
-      "url": "https://github.com/actava-ai/lattice/pull/4",
-      "state": "open",
-      "updated_at": "2026-12-13T22:16:14Z"
-    },
-    {
-      "repo": "actava-ai/lattice",
-      "number": 3,
-      "title": "fix(campaign): preserve minus signs in result headlines and report titles",
-      "url": "https://github.com/actava-ai/lattice/pull/3",
-      "state": "open",
-      "updated_at": "2026-12-13T22:16:14Z"
-    },
-    {
-      "repo": "jlcodes99/cockpit-tools",
-      "number": 3580,
-      "title": "fix(codex): clarify recovery when an oversized conversation cannot compact",
-      "url": "https://github.com/jlcodes99/cockpit-tools/pull/3580",
-      "state": "merged",
-      "updated_at": "2026-12-13T18:40:55Z"
-    },
-    {
-      "repo": "jlcodes99/cockpit-tools",
-      "number": 3654,
-      "title": "fix(updater): 区分 Linux deb 更新的系统授权与实际安装",
-      "url": "https://github.com/jlcodes99/cockpit-tools/pull/3654",
-      "state": "merged",
-      "updated_at": "2026-12-13T18:40:55Z"
-    },
-    {
-      "repo": "jlcodes99/cockpit-tools",
-      "number": 3585,
-      "title": "fix(logs): keep log data scoped to the selected file",
-      "url": "https://github.com/jlcodes99/cockpit-tools/pull/3585",
-      "state": "merged",
-      "updated_at": "2026-12-13T18:40:55Z"
     }
   ]
 }
