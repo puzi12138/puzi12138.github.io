@@ -4,15 +4,15 @@
   "stars": 6,
   "stats": {
     "as_of": "2026-12-16",
-    "contributions": 1086,
-    "current_streak": 0,
+    "contributions": 1134,
+    "current_streak": 1,
     "longest_streak": 16,
-    "prs": 186,
+    "prs": 198,
     "merged_prs": 159,
-    "commits": 436,
+    "commits": 454,
     "issues": 30,
-    "streak_start": null,
-    "streak_end": null
+    "streak_start": "2026-12-16",
+    "streak_end": "2026-12-16"
   },
   "projects": [
     {
@@ -337,6 +337,62 @@
   ],
   "prs": [
     {
+      "repo": "markedjs/marked",
+      "number": 4364,
+      "title": "fix: allow tabs in GFM table delimiter rows",
+      "url": "https://github.com/markedjs/marked/pull/4364",
+      "state": "open",
+      "updated_at": "2026-12-16T21:12:38Z"
+    },
+    {
+      "repo": "Goldbach-Proofs/leck",
+      "number": 32,
+      "title": "perf: reuse a pinned import prefix with a verified warm suffix",
+      "url": "https://github.com/Goldbach-Proofs/leck/pull/32",
+      "state": "open",
+      "updated_at": "2026-12-16T20:11:11Z"
+    },
+    {
+      "repo": "Goldbach-Proofs/leck",
+      "number": 31,
+      "title": "fix: sync import and goal snapshots with writable handles on Windows",
+      "url": "https://github.com/Goldbach-Proofs/leck/pull/31",
+      "state": "open",
+      "updated_at": "2026-12-16T20:11:08Z"
+    },
+    {
+      "repo": "Goldbach-Proofs/leck",
+      "number": 30,
+      "title": "perf(audit): collect new axiom summaries separately from cached facts",
+      "url": "https://github.com/Goldbach-Proofs/leck/pull/30",
+      "state": "open",
+      "updated_at": "2026-12-16T20:11:05Z"
+    },
+    {
+      "repo": "Goldbach-Proofs/leck",
+      "number": 29,
+      "title": "perf(kernel): keep CRLF records on the compact decoding paths",
+      "url": "https://github.com/Goldbach-Proofs/leck/pull/29",
+      "state": "open",
+      "updated_at": "2026-12-16T20:11:02Z"
+    },
+    {
+      "repo": "Goldbach-Proofs/leck",
+      "number": 28,
+      "title": "perf: batch worker pipe writes at protocol boundaries",
+      "url": "https://github.com/Goldbach-Proofs/leck/pull/28",
+      "state": "open",
+      "updated_at": "2026-12-16T20:10:59Z"
+    },
+    {
+      "repo": "Goldbach-Proofs/leck",
+      "number": 27,
+      "title": "perf: buffer manifest, verification record and fingerprint JSON I/O",
+      "url": "https://github.com/Goldbach-Proofs/leck/pull/27",
+      "state": "open",
+      "updated_at": "2026-12-16T20:10:55Z"
+    },
+    {
       "repo": "jlcodes99/cockpit-tools",
       "number": 3742,
       "title": "fix(native-api): distinguish overload event status and retry hints in recovery logs",
@@ -375,62 +431,6 @@
       "url": "https://github.com/jlcodes99/cockpit-tools/pull/3734",
       "state": "open",
       "updated_at": "2026-12-16T10:26:57Z"
-    },
-    {
-      "repo": "jlcodes99/cockpit-tools",
-      "number": 3733,
-      "title": "perf(native-api): 复用事件处理中的历史输入，避免重复深拷贝",
-      "url": "https://github.com/jlcodes99/cockpit-tools/pull/3733",
-      "state": "open",
-      "updated_at": "2026-12-16T10:26:53Z"
-    },
-    {
-      "repo": "markedjs/marked",
-      "number": 4364,
-      "title": "fix: allow tabs in GFM table delimiter rows",
-      "url": "https://github.com/markedjs/marked/pull/4364",
-      "state": "open",
-      "updated_at": "2026-12-16T09:32:19Z"
-    },
-    {
-      "repo": "jlcodes99/cockpit-tools",
-      "number": 3703,
-      "title": "fix(ui): 主窗口隐藏时释放滚动条扫描队列中的旧节点",
-      "url": "https://github.com/jlcodes99/cockpit-tools/pull/3703",
-      "state": "merged",
-      "updated_at": "2026-12-15T07:45:35Z"
-    },
-    {
-      "repo": "markedjs/marked",
-      "number": 4367,
-      "title": "fix(cli): handle closed stdout pipes",
-      "url": "https://github.com/markedjs/marked/pull/4367",
-      "state": "merged",
-      "updated_at": "2026-12-15T02:56:45Z"
-    },
-    {
-      "repo": "markedjs/marked",
-      "number": 4362,
-      "title": "fix(cli): show bundled help when man exits unsuccessfully",
-      "url": "https://github.com/markedjs/marked/pull/4362",
-      "state": "merged",
-      "updated_at": "2026-12-15T02:50:00Z"
-    },
-    {
-      "repo": "markedjs/marked",
-      "number": 4351,
-      "title": "fix: end GFM tables before ordered lists",
-      "url": "https://github.com/markedjs/marked/pull/4351",
-      "state": "merged",
-      "updated_at": "2026-12-15T02:47:02Z"
-    },
-    {
-      "repo": "markedjs/marked",
-      "number": 4344,
-      "title": "fix(cli): report non-Error configuration failures",
-      "url": "https://github.com/markedjs/marked/pull/4344",
-      "state": "merged",
-      "updated_at": "2026-12-15T02:44:39Z"
     }
   ]
 }
