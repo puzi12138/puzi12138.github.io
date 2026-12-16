@@ -1,6 +1,7 @@
 """Refresh the public project directory, recent PRs and contribution artwork."""
 
 import json
+import os
 import re
 import time
 import xml.etree.ElementTree as ET
@@ -29,8 +30,11 @@ GROUPS = {
 
 
 def fetch(url):
-    # The same anonymous requests work locally and on Actions.
     request = Request(url, headers={"User-Agent": "Moon-Bay-Street/1.0"})
+    # Keep public assets anonymous and never forward the token on redirects.
+    token = os.environ.get("GITHUB_TOKEN")
+    if token and url.startswith(API + "/"):
+        request.add_unredirected_header("Authorization", f"Bearer {token}")
     for attempt in range(3):
         try:
             with urlopen(request, timeout=20) as response:
