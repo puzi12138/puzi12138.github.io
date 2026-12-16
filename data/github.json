@@ -1,18 +1,18 @@
 {
-  "as_of": "2026-12-15",
+  "as_of": "2026-12-16",
   "profile": "https://github.com/puzi12138",
   "stars": 6,
   "stats": {
-    "as_of": "2026-12-15",
+    "as_of": "2026-12-16",
     "contributions": 1086,
-    "current_streak": 16,
+    "current_streak": 0,
     "longest_streak": 16,
     "prs": 186,
     "merged_prs": 159,
     "commits": 436,
     "issues": 30,
-    "streak_start": "2026-11-29",
-    "streak_end": "2026-12-14"
+    "streak_start": null,
+    "streak_end": null
   },
   "projects": [
     {
@@ -337,12 +337,60 @@
   ],
   "prs": [
     {
+      "repo": "jlcodes99/cockpit-tools",
+      "number": 3742,
+      "title": "fix(native-api): distinguish overload event status and retry hints in recovery logs",
+      "url": "https://github.com/jlcodes99/cockpit-tools/pull/3742",
+      "state": "open",
+      "updated_at": "2026-12-16T12:55:38Z"
+    },
+    {
+      "repo": "jlcodes99/cockpit-tools",
+      "number": 3740,
+      "title": "fix(codex): keep rejected snapshots from advancing the projection generation",
+      "url": "https://github.com/jlcodes99/cockpit-tools/pull/3740",
+      "state": "open",
+      "updated_at": "2026-12-16T12:45:23Z"
+    },
+    {
+      "repo": "jlcodes99/cockpit-tools",
+      "number": 3737,
+      "title": "fix(codex): preserve login metadata when rewriting unchanged OAuth credentials",
+      "url": "https://github.com/jlcodes99/cockpit-tools/pull/3737",
+      "state": "open",
+      "updated_at": "2026-12-16T11:34:02Z"
+    },
+    {
+      "repo": "jlcodes99/cockpit-tools",
+      "number": 3735,
+      "title": "perf(ui): 主窗口隐藏时暂停 Codex 状态和用量展示轮询",
+      "url": "https://github.com/jlcodes99/cockpit-tools/pull/3735",
+      "state": "open",
+      "updated_at": "2026-12-16T10:27:01Z"
+    },
+    {
+      "repo": "jlcodes99/cockpit-tools",
+      "number": 3734,
+      "title": "perf(native-api): 避免图片编辑重试时重复复制图片和蒙版",
+      "url": "https://github.com/jlcodes99/cockpit-tools/pull/3734",
+      "state": "open",
+      "updated_at": "2026-12-16T10:26:57Z"
+    },
+    {
+      "repo": "jlcodes99/cockpit-tools",
+      "number": 3733,
+      "title": "perf(native-api): 复用事件处理中的历史输入，避免重复深拷贝",
+      "url": "https://github.com/jlcodes99/cockpit-tools/pull/3733",
+      "state": "open",
+      "updated_at": "2026-12-16T10:26:53Z"
+    },
+    {
       "repo": "markedjs/marked",
       "number": 4364,
       "title": "fix: allow tabs in GFM table delimiter rows",
       "url": "https://github.com/markedjs/marked/pull/4364",
       "state": "open",
-      "updated_at": "2026-12-15T09:01:05Z"
+      "updated_at": "2026-12-16T09:32:19Z"
     },
     {
       "repo": "jlcodes99/cockpit-tools",
@@ -383,54 +431,6 @@
       "url": "https://github.com/markedjs/marked/pull/4344",
       "state": "merged",
       "updated_at": "2026-12-15T02:44:39Z"
-    },
-    {
-      "repo": "jlcodes99/cockpit-tools",
-      "number": 3695,
-      "title": "fix(windows): recreate the main window on reopen after WebView2 browser exit",
-      "url": "https://github.com/jlcodes99/cockpit-tools/pull/3695",
-      "state": "merged",
-      "updated_at": "2026-12-15T01:35:10Z"
-    },
-    {
-      "repo": "jlcodes99/cockpit-tools",
-      "number": 3612,
-      "title": "fix(2fa): reject unsupported vault code settings",
-      "url": "https://github.com/jlcodes99/cockpit-tools/pull/3612",
-      "state": "merged",
-      "updated_at": "2026-12-14T14:57:20Z"
-    },
-    {
-      "repo": "ProofMesh-org/proofmesh-web",
-      "number": 107,
-      "title": "fix(workbench): 从当前任务的列表同步子页签计数",
-      "url": "https://github.com/ProofMesh-org/proofmesh-web/pull/107",
-      "state": "merged",
-      "updated_at": "2026-12-14T07:04:41Z"
-    },
-    {
-      "repo": "ProofMesh-org/proofmesh-web",
-      "number": 106,
-      "title": "fix(join): 正式站首页和接入向导使用 /client/v3/ 短安装链接",
-      "url": "https://github.com/ProofMesh-org/proofmesh-web/pull/106",
-      "state": "merged",
-      "updated_at": "2026-12-14T07:03:14Z"
-    },
-    {
-      "repo": "markedjs/marked",
-      "number": 4396,
-      "title": "docs: show copy success only after the clipboard write succeeds",
-      "url": "https://github.com/markedjs/marked/pull/4396",
-      "state": "merged",
-      "updated_at": "2026-12-14T03:50:33Z"
-    },
-    {
-      "repo": "markedjs/marked",
-      "number": 4397,
-      "title": "docs(demo): keep the preview updating when history.replaceState throws",
-      "url": "https://github.com/markedjs/marked/pull/4397",
-      "state": "merged",
-      "updated_at": "2026-12-14T03:48:22Z"
     }
   ]
 }
