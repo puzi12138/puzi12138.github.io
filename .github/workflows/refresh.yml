@@ -37,29 +37,46 @@ jobs:
           git commit -m "Refresh public GitHub activity"
           git push
           echo "updated=true" >> "$GITHUB_OUTPUT"
-      # Some branch deployments start on push. Do not cancel a build by
-      # submitting a second request for the same revision.
-      - name: Verify the Pages build and request one if missing
+      - name: Verify the Pages build and recover a missing or stale build
         if: steps.publish.outputs.updated == 'true' || github.event_name == 'workflow_dispatch'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           revision=$(git rev-parse HEAD)
           builds="repos/${GITHUB_REPOSITORY}/pages/builds"
-          for attempt in {1..24}; do
+          requested=0
+          errors=0
+          for attempt in {1..30}; do
             sleep 5
             read -r commit status < <(gh api "$builds/latest" --jq '[.commit, .status] | @tsv')
             if [[ "$commit" == "$revision" ]]; then
               echo "Pages $commit is $status"
               case "$status" in
                 built) exit 0 ;;
-                errored) exit 1 ;;
+                errored) errors=$((errors + 1)) ;;
+                *) errors=0; continue ;;
               esac
-            elif [[ "$(gh api "repos/${GITHUB_REPOSITORY}/commits/main" --jq .sha)" != "$revision" ]]; then
+              # An overlapping deployment can leave a stale error in the
+              # Pages build API. Allow a minute for it to settle first.
+              if (( errors < 12 )); then continue; fi
+            else
+              errors=0
+              # Give the automatic build on push time to appear.
+              if (( attempt < 3 )); then continue; fi
+            fi
+            head=$(gh api "repos/${GITHUB_REPOSITORY}/commits/main" --jq .sha)
+            if [[ "$head" != "$revision" ]]; then
               echo "A newer revision superseded this snapshot."
               exit 0
-            elif (( attempt == 3 )); then
+            fi
+            if (( requested == 0 )); then
+              echo "Requesting one Pages build for $revision."
               gh api --method POST "$builds"
+              requested=1
+              errors=0
+            elif (( errors >= 12 )); then
+              echo "Pages still reports an error after the rebuild for $revision."
+              exit 1
             fi
           done
           echo "Timed out waiting for Pages to build $revision."
