@@ -1,18 +1,18 @@
 {
-  "as_of": "2026-12-16",
+  "as_of": "2026-12-17",
   "profile": "https://github.com/puzi12138",
   "stars": 6,
   "stats": {
-    "as_of": "2026-12-16",
-    "contributions": 1134,
-    "current_streak": 1,
+    "as_of": "2026-12-17",
+    "contributions": 1161,
+    "current_streak": 2,
     "longest_streak": 16,
-    "prs": 198,
+    "prs": 215,
     "merged_prs": 159,
     "commits": 454,
     "issues": 30,
     "streak_start": "2026-12-16",
-    "streak_end": "2026-12-16"
+    "streak_end": "2026-12-17"
   },
   "projects": [
     {
@@ -337,100 +337,100 @@
   ],
   "prs": [
     {
-      "repo": "markedjs/marked",
-      "number": 4364,
-      "title": "fix: allow tabs in GFM table delimiter rows",
-      "url": "https://github.com/markedjs/marked/pull/4364",
+      "repo": "jlcodes99/cockpit-tools",
+      "number": 3775,
+      "title": "fix(acp): preserve measured usage on interrupted turns",
+      "url": "https://github.com/jlcodes99/cockpit-tools/pull/3775",
       "state": "open",
-      "updated_at": "2026-12-16T21:12:38Z"
-    },
-    {
-      "repo": "Goldbach-Proofs/leck",
-      "number": 32,
-      "title": "perf: reuse a pinned import prefix with a verified warm suffix",
-      "url": "https://github.com/Goldbach-Proofs/leck/pull/32",
-      "state": "open",
-      "updated_at": "2026-12-16T20:11:11Z"
-    },
-    {
-      "repo": "Goldbach-Proofs/leck",
-      "number": 31,
-      "title": "fix: sync import and goal snapshots with writable handles on Windows",
-      "url": "https://github.com/Goldbach-Proofs/leck/pull/31",
-      "state": "open",
-      "updated_at": "2026-12-16T20:11:08Z"
-    },
-    {
-      "repo": "Goldbach-Proofs/leck",
-      "number": 30,
-      "title": "perf(audit): collect new axiom summaries separately from cached facts",
-      "url": "https://github.com/Goldbach-Proofs/leck/pull/30",
-      "state": "open",
-      "updated_at": "2026-12-16T20:11:05Z"
-    },
-    {
-      "repo": "Goldbach-Proofs/leck",
-      "number": 29,
-      "title": "perf(kernel): keep CRLF records on the compact decoding paths",
-      "url": "https://github.com/Goldbach-Proofs/leck/pull/29",
-      "state": "open",
-      "updated_at": "2026-12-16T20:11:02Z"
-    },
-    {
-      "repo": "Goldbach-Proofs/leck",
-      "number": 28,
-      "title": "perf: batch worker pipe writes at protocol boundaries",
-      "url": "https://github.com/Goldbach-Proofs/leck/pull/28",
-      "state": "open",
-      "updated_at": "2026-12-16T20:10:59Z"
-    },
-    {
-      "repo": "Goldbach-Proofs/leck",
-      "number": 27,
-      "title": "perf: buffer manifest, verification record and fingerprint JSON I/O",
-      "url": "https://github.com/Goldbach-Proofs/leck/pull/27",
-      "state": "open",
-      "updated_at": "2026-12-16T20:10:55Z"
+      "updated_at": "2026-12-17T18:43:02Z"
     },
     {
       "repo": "jlcodes99/cockpit-tools",
-      "number": 3742,
-      "title": "fix(native-api): distinguish overload event status and retry hints in recovery logs",
-      "url": "https://github.com/jlcodes99/cockpit-tools/pull/3742",
+      "number": 3773,
+      "title": "fix(settings): keep quota wakeup refresh options consistent",
+      "url": "https://github.com/jlcodes99/cockpit-tools/pull/3773",
       "state": "open",
-      "updated_at": "2026-12-16T12:55:38Z"
+      "updated_at": "2026-12-17T17:50:08Z"
     },
     {
       "repo": "jlcodes99/cockpit-tools",
-      "number": 3740,
-      "title": "fix(codex): keep rejected snapshots from advancing the projection generation",
-      "url": "https://github.com/jlcodes99/cockpit-tools/pull/3740",
+      "number": 3768,
+      "title": "fix(security): bind plugin WebSocket bridge to loopback",
+      "url": "https://github.com/jlcodes99/cockpit-tools/pull/3768",
       "state": "open",
-      "updated_at": "2026-12-16T12:45:23Z"
+      "updated_at": "2026-12-17T16:57:13Z"
     },
     {
       "repo": "jlcodes99/cockpit-tools",
-      "number": 3737,
-      "title": "fix(codex): preserve login metadata when rewriting unchanged OAuth credentials",
-      "url": "https://github.com/jlcodes99/cockpit-tools/pull/3737",
+      "number": 3776,
+      "title": "fix(acp): recover verified same-turn subagent messages after interruption",
+      "url": "https://github.com/jlcodes99/cockpit-tools/pull/3776",
       "state": "open",
-      "updated_at": "2026-12-16T11:34:02Z"
+      "updated_at": "2026-12-17T16:55:44Z"
     },
     {
       "repo": "jlcodes99/cockpit-tools",
-      "number": 3735,
-      "title": "perf(ui): 主窗口隐藏时暂停 Codex 状态和用量展示轮询",
-      "url": "https://github.com/jlcodes99/cockpit-tools/pull/3735",
+      "number": 3774,
+      "title": "fix(workbuddy): resolve the versioned WorkBuddy AI app for Windows key reads",
+      "url": "https://github.com/jlcodes99/cockpit-tools/pull/3774",
       "state": "open",
-      "updated_at": "2026-12-16T10:27:01Z"
+      "updated_at": "2026-12-17T16:51:21Z"
     },
     {
       "repo": "jlcodes99/cockpit-tools",
-      "number": 3734,
-      "title": "perf(native-api): 避免图片编辑重试时重复复制图片和蒙版",
-      "url": "https://github.com/jlcodes99/cockpit-tools/pull/3734",
+      "number": 3772,
+      "title": "feat(antigravity): support opt-in agy-only quota refresh",
+      "url": "https://github.com/jlcodes99/cockpit-tools/pull/3772",
       "state": "open",
-      "updated_at": "2026-12-16T10:26:57Z"
+      "updated_at": "2026-12-17T16:43:09Z"
+    },
+    {
+      "repo": "jlcodes99/cockpit-tools",
+      "number": 3771,
+      "title": "fix(workbuddy): keep internal compaction summaries out of assistant output",
+      "url": "https://github.com/jlcodes99/cockpit-tools/pull/3771",
+      "state": "open",
+      "updated_at": "2026-12-17T16:33:28Z"
+    },
+    {
+      "repo": "jlcodes99/cockpit-tools",
+      "number": 3770,
+      "title": "fix(ui): isolate stale reset credit refreshes",
+      "url": "https://github.com/jlcodes99/cockpit-tools/pull/3770",
+      "state": "open",
+      "updated_at": "2026-12-17T16:33:09Z"
+    },
+    {
+      "repo": "jlcodes99/cockpit-tools",
+      "number": 3769,
+      "title": "feat(codex): make the desktop session readiness timeout configurable",
+      "url": "https://github.com/jlcodes99/cockpit-tools/pull/3769",
+      "state": "open",
+      "updated_at": "2026-12-17T16:22:09Z"
+    },
+    {
+      "repo": "Goldbach-Proofs/goldbach-proofs-cli",
+      "number": 47,
+      "title": "docs: troubleshoot Mathlib cache permissions and slow Windows imports",
+      "url": "https://github.com/Goldbach-Proofs/goldbach-proofs-cli/pull/47",
+      "state": "open",
+      "updated_at": "2026-12-17T15:48:38Z"
+    },
+    {
+      "repo": "Goldbach-Proofs/goldbach-proofs-cli",
+      "number": 48,
+      "title": "fix(cli): point claim and recovery hints at the standalone CLI",
+      "url": "https://github.com/Goldbach-Proofs/goldbach-proofs-cli/pull/48",
+      "state": "open",
+      "updated_at": "2026-12-17T15:48:44Z"
+    },
+    {
+      "repo": "Goldbach-Proofs/goldbach-proofs-cli",
+      "number": 50,
+      "title": "fix(cli): explain unusable Desk responses without replaying writes",
+      "url": "https://github.com/Goldbach-Proofs/goldbach-proofs-cli/pull/50",
+      "state": "open",
+      "updated_at": "2026-12-17T15:46:19Z"
     }
   ]
 }
