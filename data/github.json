@@ -1,18 +1,18 @@
 {
-  "as_of": "2026-12-17",
+  "as_of": "2026-12-18",
   "profile": "https://github.com/puzi12138",
   "stars": 6,
   "stats": {
-    "as_of": "2026-12-17",
-    "contributions": 1161,
-    "current_streak": 2,
+    "as_of": "2026-12-18",
+    "contributions": 1198,
+    "current_streak": 3,
     "longest_streak": 16,
-    "prs": 215,
-    "merged_prs": 159,
-    "commits": 454,
-    "issues": 30,
+    "prs": 228,
+    "merged_prs": 167,
+    "commits": 463,
+    "issues": 31,
     "streak_start": "2026-12-16",
-    "streak_end": "2026-12-17"
+    "streak_end": "2026-12-18"
   },
   "projects": [
     {
@@ -337,100 +337,100 @@
   ],
   "prs": [
     {
-      "repo": "jlcodes99/cockpit-tools",
-      "number": 3775,
-      "title": "fix(acp): preserve measured usage on interrupted turns",
-      "url": "https://github.com/jlcodes99/cockpit-tools/pull/3775",
+      "repo": "markedjs/marked",
+      "number": 4457,
+      "title": "fix: preserve leading underscores in GFM email autolinks",
+      "url": "https://github.com/markedjs/marked/pull/4457",
+      "state": "closed",
+      "updated_at": "2026-12-18T21:01:43Z"
+    },
+    {
+      "repo": "ProofMesh-org/proofmesh-client",
+      "number": 42,
+      "title": "fix(client): preserve HTTP 429 details when the error body is unreadable",
+      "url": "https://github.com/ProofMesh-org/proofmesh-client/pull/42",
       "state": "open",
-      "updated_at": "2026-12-17T18:43:02Z"
+      "updated_at": "2026-12-18T17:01:10Z"
+    },
+    {
+      "repo": "Goldbach-Proofs/goldbach-web",
+      "number": 387,
+      "title": "fix(catalogue): hide stale translations while an abstract override is active",
+      "url": "https://github.com/Goldbach-Proofs/goldbach-web/pull/387",
+      "state": "open",
+      "updated_at": "2026-12-18T17:01:02Z"
+    },
+    {
+      "repo": "Goldbach-Proofs/leck",
+      "number": 32,
+      "title": "perf: reuse a pinned import prefix with a verified warm suffix",
+      "url": "https://github.com/Goldbach-Proofs/leck/pull/32",
+      "state": "merged",
+      "updated_at": "2026-12-18T16:42:01Z"
+    },
+    {
+      "repo": "Goldbach-Proofs/leck",
+      "number": 33,
+      "title": "perf: avoid duplicate prepared compiler hash probes",
+      "url": "https://github.com/Goldbach-Proofs/leck/pull/33",
+      "state": "merged",
+      "updated_at": "2026-12-18T16:42:01Z"
     },
     {
       "repo": "jlcodes99/cockpit-tools",
-      "number": 3773,
-      "title": "fix(settings): keep quota wakeup refresh options consistent",
-      "url": "https://github.com/jlcodes99/cockpit-tools/pull/3773",
+      "number": 3792,
+      "title": "test(native-api): give oversized DeepSeek requests time to parse in CI",
+      "url": "https://github.com/jlcodes99/cockpit-tools/pull/3792",
       "state": "open",
-      "updated_at": "2026-12-17T17:50:08Z"
+      "updated_at": "2026-12-18T15:02:41Z"
     },
     {
       "repo": "jlcodes99/cockpit-tools",
-      "number": 3768,
-      "title": "fix(security): bind plugin WebSocket bridge to loopback",
-      "url": "https://github.com/jlcodes99/cockpit-tools/pull/3768",
+      "number": 3790,
+      "title": "fix(acp): identify invalid tool descriptions without exposing their contents",
+      "url": "https://github.com/jlcodes99/cockpit-tools/pull/3790",
       "state": "open",
-      "updated_at": "2026-12-17T16:57:13Z"
+      "updated_at": "2026-12-18T15:02:50Z"
     },
     {
-      "repo": "jlcodes99/cockpit-tools",
-      "number": 3776,
-      "title": "fix(acp): recover verified same-turn subagent messages after interruption",
-      "url": "https://github.com/jlcodes99/cockpit-tools/pull/3776",
+      "repo": "ProofMesh-org/proofmesh-web",
+      "number": 125,
+      "title": "fix(web): request proofs for full task details",
+      "url": "https://github.com/ProofMesh-org/proofmesh-web/pull/125",
       "state": "open",
-      "updated_at": "2026-12-17T16:55:44Z"
+      "updated_at": "2026-12-18T14:31:14Z"
     },
     {
-      "repo": "jlcodes99/cockpit-tools",
-      "number": 3774,
-      "title": "fix(workbuddy): resolve the versioned WorkBuddy AI app for Windows key reads",
-      "url": "https://github.com/jlcodes99/cockpit-tools/pull/3774",
+      "repo": "Goldbach-Proofs/goldbach-ci",
+      "number": 172,
+      "title": "fix(cache): serialize Windows shared-cache publications",
+      "url": "https://github.com/Goldbach-Proofs/goldbach-ci/pull/172",
       "state": "open",
-      "updated_at": "2026-12-17T16:51:21Z"
+      "updated_at": "2026-12-18T10:15:38Z"
     },
     {
-      "repo": "jlcodes99/cockpit-tools",
-      "number": 3772,
-      "title": "feat(antigravity): support opt-in agy-only quota refresh",
-      "url": "https://github.com/jlcodes99/cockpit-tools/pull/3772",
+      "repo": "Goldbach-Proofs/goldbach-ci",
+      "number": 171,
+      "title": "fix(shadow): preserve termination causes in replay diagnostics",
+      "url": "https://github.com/Goldbach-Proofs/goldbach-ci/pull/171",
       "state": "open",
-      "updated_at": "2026-12-17T16:43:09Z"
-    },
-    {
-      "repo": "jlcodes99/cockpit-tools",
-      "number": 3771,
-      "title": "fix(workbuddy): keep internal compaction summaries out of assistant output",
-      "url": "https://github.com/jlcodes99/cockpit-tools/pull/3771",
-      "state": "open",
-      "updated_at": "2026-12-17T16:33:28Z"
-    },
-    {
-      "repo": "jlcodes99/cockpit-tools",
-      "number": 3770,
-      "title": "fix(ui): isolate stale reset credit refreshes",
-      "url": "https://github.com/jlcodes99/cockpit-tools/pull/3770",
-      "state": "open",
-      "updated_at": "2026-12-17T16:33:09Z"
-    },
-    {
-      "repo": "jlcodes99/cockpit-tools",
-      "number": 3769,
-      "title": "feat(codex): make the desktop session readiness timeout configurable",
-      "url": "https://github.com/jlcodes99/cockpit-tools/pull/3769",
-      "state": "open",
-      "updated_at": "2026-12-17T16:22:09Z"
+      "updated_at": "2026-12-18T10:15:24Z"
     },
     {
       "repo": "Goldbach-Proofs/goldbach-proofs-cli",
-      "number": 47,
-      "title": "docs: troubleshoot Mathlib cache permissions and slow Windows imports",
-      "url": "https://github.com/Goldbach-Proofs/goldbach-proofs-cli/pull/47",
+      "number": 40,
+      "title": "ci: test the CLI on Windows and Ubuntu with Python 3.10 and 3.12",
+      "url": "https://github.com/Goldbach-Proofs/goldbach-proofs-cli/pull/40",
       "state": "open",
-      "updated_at": "2026-12-17T15:48:38Z"
+      "updated_at": "2026-12-18T09:28:08Z"
     },
     {
-      "repo": "Goldbach-Proofs/goldbach-proofs-cli",
-      "number": 48,
-      "title": "fix(cli): point claim and recovery hints at the standalone CLI",
-      "url": "https://github.com/Goldbach-Proofs/goldbach-proofs-cli/pull/48",
+      "repo": "Goldbach-Proofs/goldbach-ci",
+      "number": 163,
+      "title": "fix(worker): freeze the goal in the declared statement import context",
+      "url": "https://github.com/Goldbach-Proofs/goldbach-ci/pull/163",
       "state": "open",
-      "updated_at": "2026-12-17T15:48:44Z"
-    },
-    {
-      "repo": "Goldbach-Proofs/goldbach-proofs-cli",
-      "number": 50,
-      "title": "fix(cli): explain unusable Desk responses without replaying writes",
-      "url": "https://github.com/Goldbach-Proofs/goldbach-proofs-cli/pull/50",
-      "state": "open",
-      "updated_at": "2026-12-17T15:46:19Z"
+      "updated_at": "2026-12-18T09:28:08Z"
     }
   ]
 }
