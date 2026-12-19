@@ -44,11 +44,38 @@ jobs:
         run: |
           revision=$(git rev-parse HEAD)
           builds="repos/${GITHUB_REPOSITORY}/pages/builds"
+          # Only repeat read-only API calls on transient transport or gateway errors.
+          # Never repeat a build request just because its response was lost.
+          api_error=$(mktemp)
+          trap 'rm -f "$api_error"' EXIT
+          api_read() {
+            local delay result rc
+            for delay in 0 2 4; do
+              if (( delay )); then sleep "$delay"; fi
+              if result=$(gh api "$@" 2>"$api_error"); then
+                printf '%s\n' "$result"
+                return 0
+              else
+                rc=$?
+              fi
+              cat "$api_error" >&2
+              case "$(<"$api_error")" in
+                *"HTTP 502)"*|*"HTTP 503)"*|*"HTTP 504)"*|*"TLS handshake timeout"*|*"connection reset by peer"*|*"i/o timeout"*|*": EOF") ;;
+                *) return "$rc" ;;
+              esac
+            done
+            return "$rc"
+          }
           requested=0
           errors=0
           for attempt in {1..30}; do
             sleep 5
-            read -r commit status < <(gh api "$builds/latest" --jq '[.commit, .status] | @tsv')
+            build=$(api_read "$builds/latest" --jq '[.commit, .status] | @tsv')
+            read -r commit status <<< "$build"
+            if [[ ! "$commit" =~ ^[0-9a-f]{40}$ || -z "$status" || "$status" == null ]]; then
+              echo "Pages returned incomplete build metadata." >&2
+              exit 1
+            fi
             if [[ "$commit" == "$revision" ]]; then
               echo "Pages $commit is $status"
               case "$status" in
@@ -64,7 +91,11 @@ jobs:
               # Give the automatic build on push time to appear.
               if (( attempt < 3 )); then continue; fi
             fi
-            head=$(gh api "repos/${GITHUB_REPOSITORY}/commits/main" --jq .sha)
+            head=$(api_read "repos/${GITHUB_REPOSITORY}/commits/main" --jq .sha)
+            if [[ ! "$head" =~ ^[0-9a-f]{40}$ ]]; then
+              echo "Cannot determine the current branch head." >&2
+              exit 1
+            fi
             if [[ "$head" != "$revision" ]]; then
               echo "A newer revision superseded this snapshot."
               exit 0
