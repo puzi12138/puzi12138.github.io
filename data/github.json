@@ -3,16 +3,16 @@
   "profile": "https://github.com/puzi12138",
   "stars": 6,
   "stats": {
-    "as_of": "2026-12-18",
-    "contributions": 1198,
-    "current_streak": 3,
+    "as_of": "2026-12-19",
+    "contributions": 1249,
+    "current_streak": 4,
     "longest_streak": 16,
-    "prs": 228,
-    "merged_prs": 167,
-    "commits": 463,
+    "prs": 243,
+    "merged_prs": 187,
+    "commits": 495,
     "issues": 31,
     "streak_start": "2026-12-16",
-    "streak_end": "2026-12-18"
+    "streak_end": "2026-12-19"
   },
   "projects": [
     {
@@ -338,6 +338,14 @@
   "prs": [
     {
       "repo": "jlcodes99/cockpit-tools",
+      "number": 3790,
+      "title": "fix(acp): identify invalid tool descriptions without exposing their contents",
+      "url": "https://github.com/jlcodes99/cockpit-tools/pull/3790",
+      "state": "open",
+      "updated_at": "2026-12-19T17:21:05Z"
+    },
+    {
+      "repo": "jlcodes99/cockpit-tools",
       "number": 3837,
       "title": "test(quota): serialize queued refresh snapshot writes",
       "url": "https://github.com/jlcodes99/cockpit-tools/pull/3837",
@@ -421,14 +429,6 @@
       "number": 3733,
       "title": "perf(native-api): 复用事件处理中的历史输入，避免重复深拷贝",
       "url": "https://github.com/jlcodes99/cockpit-tools/pull/3733",
-      "state": "merged",
-      "updated_at": "2026-12-19T09:15:34Z"
-    },
-    {
-      "repo": "jlcodes99/cockpit-tools",
-      "number": 3767,
-      "title": "fix(native-api): preserve scheduled Codex heartbeats during account failover",
-      "url": "https://github.com/jlcodes99/cockpit-tools/pull/3767",
       "state": "merged",
       "updated_at": "2026-12-19T09:15:34Z"
     }
