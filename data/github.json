@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-18",
+  "as_of": "2026-12-19",
   "profile": "https://github.com/puzi12138",
   "stars": 6,
   "stats": {
@@ -337,100 +337,100 @@
   ],
   "prs": [
     {
-      "repo": "markedjs/marked",
-      "number": 4457,
-      "title": "fix: preserve leading underscores in GFM email autolinks",
-      "url": "https://github.com/markedjs/marked/pull/4457",
-      "state": "closed",
-      "updated_at": "2026-12-18T21:01:43Z"
+      "repo": "jlcodes99/cockpit-tools",
+      "number": 3837,
+      "title": "test(quota): serialize queued refresh snapshot writes",
+      "url": "https://github.com/jlcodes99/cockpit-tools/pull/3837",
+      "state": "open",
+      "updated_at": "2026-12-19T16:59:29Z"
     },
     {
-      "repo": "ProofMesh-org/proofmesh-client",
-      "number": 42,
-      "title": "fix(client): preserve HTTP 429 details when the error body is unreadable",
-      "url": "https://github.com/ProofMesh-org/proofmesh-client/pull/42",
+      "repo": "sharkdp/bat",
+      "number": 4189,
+      "title": "Document how to write a local bat syntax",
+      "url": "https://github.com/sharkdp/bat/pull/4189",
       "state": "open",
-      "updated_at": "2026-12-18T17:01:10Z"
-    },
-    {
-      "repo": "Goldbach-Proofs/goldbach-web",
-      "number": 387,
-      "title": "fix(catalogue): hide stale translations while an abstract override is active",
-      "url": "https://github.com/Goldbach-Proofs/goldbach-web/pull/387",
-      "state": "open",
-      "updated_at": "2026-12-18T17:01:02Z"
+      "updated_at": "2026-12-19T16:57:36Z"
     },
     {
       "repo": "Goldbach-Proofs/leck",
-      "number": 32,
-      "title": "perf: reuse a pinned import prefix with a verified warm suffix",
-      "url": "https://github.com/Goldbach-Proofs/leck/pull/32",
-      "state": "merged",
-      "updated_at": "2026-12-18T16:42:01Z"
-    },
-    {
-      "repo": "Goldbach-Proofs/leck",
-      "number": 33,
-      "title": "perf: avoid duplicate prepared compiler hash probes",
-      "url": "https://github.com/Goldbach-Proofs/leck/pull/33",
-      "state": "merged",
-      "updated_at": "2026-12-18T16:42:01Z"
-    },
-    {
-      "repo": "jlcodes99/cockpit-tools",
-      "number": 3792,
-      "title": "test(native-api): give oversized DeepSeek requests time to parse in CI",
-      "url": "https://github.com/jlcodes99/cockpit-tools/pull/3792",
+      "number": 34,
+      "title": "ci: preserve release archive test failures in the package matrix",
+      "url": "https://github.com/Goldbach-Proofs/leck/pull/34",
       "state": "open",
-      "updated_at": "2026-12-18T15:02:41Z"
-    },
-    {
-      "repo": "jlcodes99/cockpit-tools",
-      "number": 3790,
-      "title": "fix(acp): identify invalid tool descriptions without exposing their contents",
-      "url": "https://github.com/jlcodes99/cockpit-tools/pull/3790",
-      "state": "open",
-      "updated_at": "2026-12-18T15:02:50Z"
+      "updated_at": "2026-12-19T16:57:20Z"
     },
     {
       "repo": "ProofMesh-org/proofmesh-web",
       "number": 125,
       "title": "fix(web): request proofs for full task details",
       "url": "https://github.com/ProofMesh-org/proofmesh-web/pull/125",
-      "state": "open",
-      "updated_at": "2026-12-18T14:31:14Z"
+      "state": "merged",
+      "updated_at": "2026-12-19T16:40:56Z"
     },
     {
-      "repo": "Goldbach-Proofs/goldbach-ci",
-      "number": 172,
-      "title": "fix(cache): serialize Windows shared-cache publications",
-      "url": "https://github.com/Goldbach-Proofs/goldbach-ci/pull/172",
-      "state": "open",
-      "updated_at": "2026-12-18T10:15:38Z"
+      "repo": "ProofMesh-org/proofmesh-client",
+      "number": 42,
+      "title": "fix(client): preserve HTTP 429 details when the error body is unreadable",
+      "url": "https://github.com/ProofMesh-org/proofmesh-client/pull/42",
+      "state": "merged",
+      "updated_at": "2026-12-19T16:39:32Z"
     },
     {
-      "repo": "Goldbach-Proofs/goldbach-ci",
-      "number": 171,
-      "title": "fix(shadow): preserve termination causes in replay diagnostics",
-      "url": "https://github.com/Goldbach-Proofs/goldbach-ci/pull/171",
+      "repo": "SmileSlight/minecraft-mob-arena",
+      "number": 14,
+      "title": "ci: validate Fabric builds, catalog and map navigation",
+      "url": "https://github.com/SmileSlight/minecraft-mob-arena/pull/14",
       "state": "open",
-      "updated_at": "2026-12-18T10:15:24Z"
+      "updated_at": "2026-12-19T15:01:21Z"
     },
     {
-      "repo": "Goldbach-Proofs/goldbach-proofs-cli",
-      "number": 40,
-      "title": "ci: test the CLI on Windows and Ubuntu with Python 3.10 and 3.12",
-      "url": "https://github.com/Goldbach-Proofs/goldbach-proofs-cli/pull/40",
+      "repo": "SmileSlight/minecraft-mob-arena",
+      "number": 13,
+      "title": "test(perf): add a reproducible multi-room sight benchmark",
+      "url": "https://github.com/SmileSlight/minecraft-mob-arena/pull/13",
       "state": "open",
-      "updated_at": "2026-12-18T09:28:08Z"
+      "updated_at": "2026-12-19T15:01:18Z"
     },
     {
-      "repo": "Goldbach-Proofs/goldbach-ci",
-      "number": 163,
-      "title": "fix(worker): freeze the goal in the declared statement import context",
-      "url": "https://github.com/Goldbach-Proofs/goldbach-ci/pull/163",
+      "repo": "SmileSlight/minecraft-mob-arena",
+      "number": 12,
+      "title": "perf(client): update only changed minimap visibility pixels",
+      "url": "https://github.com/SmileSlight/minecraft-mob-arena/pull/12",
       "state": "open",
-      "updated_at": "2026-12-18T09:28:08Z"
+      "updated_at": "2026-12-19T15:01:14Z"
+    },
+    {
+      "repo": "SmileSlight/minecraft-mob-arena",
+      "number": 11,
+      "title": "perf(client): reuse neighboring cells when building fog geometry",
+      "url": "https://github.com/SmileSlight/minecraft-mob-arena/pull/11",
+      "state": "open",
+      "updated_at": "2026-12-19T15:01:10Z"
+    },
+    {
+      "repo": "SmileSlight/minecraft-mob-arena",
+      "number": 10,
+      "title": "perf(packaging): stream playtest archives and checksums",
+      "url": "https://github.com/SmileSlight/minecraft-mob-arena/pull/10",
+      "state": "open",
+      "updated_at": "2026-12-19T15:01:06Z"
+    },
+    {
+      "repo": "jlcodes99/cockpit-tools",
+      "number": 3733,
+      "title": "perf(native-api): 复用事件处理中的历史输入，避免重复深拷贝",
+      "url": "https://github.com/jlcodes99/cockpit-tools/pull/3733",
+      "state": "merged",
+      "updated_at": "2026-12-19T09:15:34Z"
+    },
+    {
+      "repo": "jlcodes99/cockpit-tools",
+      "number": 3767,
+      "title": "fix(native-api): preserve scheduled Codex heartbeats during account failover",
+      "url": "https://github.com/jlcodes99/cockpit-tools/pull/3767",
+      "state": "merged",
+      "updated_at": "2026-12-19T09:15:34Z"
     }
   ]
 }
