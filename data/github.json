@@ -1,18 +1,18 @@
 {
-  "as_of": "2026-12-19",
+  "as_of": "2026-12-20",
   "profile": "https://github.com/puzi12138",
   "stars": 6,
   "stats": {
-    "as_of": "2026-12-19",
-    "contributions": 1249,
-    "current_streak": 4,
+    "as_of": "2026-12-20",
+    "contributions": 1258,
+    "current_streak": 5,
     "longest_streak": 16,
-    "prs": 243,
-    "merged_prs": 187,
-    "commits": 495,
+    "prs": 246,
+    "merged_prs": 192,
+    "commits": 501,
     "issues": 31,
     "streak_start": "2026-12-16",
-    "streak_end": "2026-12-19"
+    "streak_end": "2026-12-20"
   },
   "projects": [
     {
@@ -337,6 +337,46 @@
   ],
   "prs": [
     {
+      "repo": "Goldbach-Proofs/leck",
+      "number": 35,
+      "title": "fix: report blocked theorem targets in JSONL progress",
+      "url": "https://github.com/Goldbach-Proofs/leck/pull/35",
+      "state": "merged",
+      "updated_at": "2026-12-20T19:10:10Z"
+    },
+    {
+      "repo": "Goldbach-Proofs/leck",
+      "number": 36,
+      "title": "perf: defer replay dependencies on warm cache hits",
+      "url": "https://github.com/Goldbach-Proofs/leck/pull/36",
+      "state": "merged",
+      "updated_at": "2026-12-20T19:10:10Z"
+    },
+    {
+      "repo": "Goldbach-Proofs/leck",
+      "number": 37,
+      "title": "perf: reuse the worker probe during pinned query fallback",
+      "url": "https://github.com/Goldbach-Proofs/leck/pull/37",
+      "state": "merged",
+      "updated_at": "2026-12-20T19:10:10Z"
+    },
+    {
+      "repo": "Goldbach-Proofs/leck",
+      "number": 34,
+      "title": "ci: preserve release archive test failures in the package matrix",
+      "url": "https://github.com/Goldbach-Proofs/leck/pull/34",
+      "state": "merged",
+      "updated_at": "2026-12-20T19:10:10Z"
+    },
+    {
+      "repo": "alecthomas/kong",
+      "number": 696,
+      "title": "fix: preserve unknown options in positional passthrough",
+      "url": "https://github.com/alecthomas/kong/pull/696",
+      "state": "merged",
+      "updated_at": "2026-12-20T07:15:50Z"
+    },
+    {
       "repo": "jlcodes99/cockpit-tools",
       "number": 3790,
       "title": "fix(acp): identify invalid tool descriptions without exposing their contents",
@@ -359,14 +399,6 @@
       "url": "https://github.com/sharkdp/bat/pull/4189",
       "state": "open",
       "updated_at": "2026-12-19T16:57:36Z"
-    },
-    {
-      "repo": "Goldbach-Proofs/leck",
-      "number": 34,
-      "title": "ci: preserve release archive test failures in the package matrix",
-      "url": "https://github.com/Goldbach-Proofs/leck/pull/34",
-      "state": "open",
-      "updated_at": "2026-12-19T16:57:20Z"
     },
     {
       "repo": "ProofMesh-org/proofmesh-web",
@@ -399,38 +431,6 @@
       "url": "https://github.com/SmileSlight/minecraft-mob-arena/pull/13",
       "state": "open",
       "updated_at": "2026-12-19T15:01:18Z"
-    },
-    {
-      "repo": "SmileSlight/minecraft-mob-arena",
-      "number": 12,
-      "title": "perf(client): update only changed minimap visibility pixels",
-      "url": "https://github.com/SmileSlight/minecraft-mob-arena/pull/12",
-      "state": "open",
-      "updated_at": "2026-12-19T15:01:14Z"
-    },
-    {
-      "repo": "SmileSlight/minecraft-mob-arena",
-      "number": 11,
-      "title": "perf(client): reuse neighboring cells when building fog geometry",
-      "url": "https://github.com/SmileSlight/minecraft-mob-arena/pull/11",
-      "state": "open",
-      "updated_at": "2026-12-19T15:01:10Z"
-    },
-    {
-      "repo": "SmileSlight/minecraft-mob-arena",
-      "number": 10,
-      "title": "perf(packaging): stream playtest archives and checksums",
-      "url": "https://github.com/SmileSlight/minecraft-mob-arena/pull/10",
-      "state": "open",
-      "updated_at": "2026-12-19T15:01:06Z"
-    },
-    {
-      "repo": "jlcodes99/cockpit-tools",
-      "number": 3733,
-      "title": "perf(native-api): 复用事件处理中的历史输入，避免重复深拷贝",
-      "url": "https://github.com/jlcodes99/cockpit-tools/pull/3733",
-      "state": "merged",
-      "updated_at": "2026-12-19T09:15:34Z"
     }
   ]
 }
