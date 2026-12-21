@@ -1,18 +1,18 @@
 {
-  "as_of": "2026-12-20",
+  "as_of": "2026-12-21",
   "profile": "https://github.com/puzi12138",
   "stars": 6,
   "stats": {
-    "as_of": "2026-12-20",
-    "contributions": 1258,
-    "current_streak": 5,
+    "as_of": "2026-12-21",
+    "contributions": 1285,
+    "current_streak": 6,
     "longest_streak": 16,
-    "prs": 246,
-    "merged_prs": 192,
-    "commits": 501,
+    "prs": 256,
+    "merged_prs": 199,
+    "commits": 511,
     "issues": 31,
     "streak_start": "2026-12-16",
-    "streak_end": "2026-12-20"
+    "streak_end": "2026-12-21"
   },
   "projects": [
     {
@@ -337,100 +337,100 @@
   ],
   "prs": [
     {
-      "repo": "Goldbach-Proofs/leck",
-      "number": 35,
-      "title": "fix: report blocked theorem targets in JSONL progress",
-      "url": "https://github.com/Goldbach-Proofs/leck/pull/35",
+      "repo": "ProofMesh-org/ProofMesh-Adapter-Goldbach",
+      "number": 10,
+      "title": "fix(http): cap overflowing Retry-After delta seconds",
+      "url": "https://github.com/ProofMesh-org/ProofMesh-Adapter-Goldbach/pull/10",
       "state": "merged",
-      "updated_at": "2026-12-20T19:10:10Z"
+      "updated_at": "2026-12-21T15:09:51Z"
     },
     {
-      "repo": "Goldbach-Proofs/leck",
-      "number": 36,
-      "title": "perf: defer replay dependencies on warm cache hits",
-      "url": "https://github.com/Goldbach-Proofs/leck/pull/36",
+      "repo": "ProofMesh-org/ProofMesh",
+      "number": 1062,
+      "title": "ci: 限定 skeleton-lean 安装 elan 时使用的 Ubuntu 软件源",
+      "url": "https://github.com/ProofMesh-org/ProofMesh/pull/1062",
       "state": "merged",
-      "updated_at": "2026-12-20T19:10:10Z"
-    },
-    {
-      "repo": "Goldbach-Proofs/leck",
-      "number": 37,
-      "title": "perf: reuse the worker probe during pinned query fallback",
-      "url": "https://github.com/Goldbach-Proofs/leck/pull/37",
-      "state": "merged",
-      "updated_at": "2026-12-20T19:10:10Z"
-    },
-    {
-      "repo": "Goldbach-Proofs/leck",
-      "number": 34,
-      "title": "ci: preserve release archive test failures in the package matrix",
-      "url": "https://github.com/Goldbach-Proofs/leck/pull/34",
-      "state": "merged",
-      "updated_at": "2026-12-20T19:10:10Z"
-    },
-    {
-      "repo": "alecthomas/kong",
-      "number": 696,
-      "title": "fix: preserve unknown options in positional passthrough",
-      "url": "https://github.com/alecthomas/kong/pull/696",
-      "state": "merged",
-      "updated_at": "2026-12-20T07:15:50Z"
+      "updated_at": "2026-12-21T15:05:07Z"
     },
     {
       "repo": "jlcodes99/cockpit-tools",
-      "number": 3790,
-      "title": "fix(acp): identify invalid tool descriptions without exposing their contents",
-      "url": "https://github.com/jlcodes99/cockpit-tools/pull/3790",
+      "number": 3782,
+      "title": "feat(codex): optionally skip scheduled wakeups for exhausted accounts",
+      "url": "https://github.com/jlcodes99/cockpit-tools/pull/3782",
+      "state": "merged",
+      "updated_at": "2026-12-21T10:20:45Z"
+    },
+    {
+      "repo": "Goldbach-Proofs/goldbach-web",
+      "number": 430,
+      "title": "fix(tasks): keep public battle ratings consistent across the board, detail and list",
+      "url": "https://github.com/Goldbach-Proofs/goldbach-web/pull/430",
       "state": "open",
-      "updated_at": "2026-12-19T17:21:05Z"
+      "updated_at": "2026-12-21T04:53:48Z"
     },
     {
       "repo": "jlcodes99/cockpit-tools",
-      "number": 3837,
-      "title": "test(quota): serialize queued refresh snapshot writes",
-      "url": "https://github.com/jlcodes99/cockpit-tools/pull/3837",
+      "number": 3877,
+      "title": "fix(antigravity): distinguish slow agy probes from outdated versions",
+      "url": "https://github.com/jlcodes99/cockpit-tools/pull/3877",
       "state": "open",
-      "updated_at": "2026-12-19T16:59:29Z"
+      "updated_at": "2026-12-21T04:42:46Z"
     },
     {
-      "repo": "sharkdp/bat",
-      "number": 4189,
-      "title": "Document how to write a local bat syntax",
-      "url": "https://github.com/sharkdp/bat/pull/4189",
+      "repo": "jlcodes99/cockpit-tools",
+      "number": 3876,
+      "title": "fix(updater): offer the Windows portable ZIP without staging an installer",
+      "url": "https://github.com/jlcodes99/cockpit-tools/pull/3876",
       "state": "open",
-      "updated_at": "2026-12-19T16:57:36Z"
+      "updated_at": "2026-12-21T04:41:01Z"
     },
     {
-      "repo": "ProofMesh-org/proofmesh-web",
-      "number": 125,
-      "title": "fix(web): request proofs for full task details",
-      "url": "https://github.com/ProofMesh-org/proofmesh-web/pull/125",
-      "state": "merged",
-      "updated_at": "2026-12-19T16:40:56Z"
-    },
-    {
-      "repo": "ProofMesh-org/proofmesh-client",
-      "number": 42,
-      "title": "fix(client): preserve HTTP 429 details when the error body is unreadable",
-      "url": "https://github.com/ProofMesh-org/proofmesh-client/pull/42",
-      "state": "merged",
-      "updated_at": "2026-12-19T16:39:32Z"
-    },
-    {
-      "repo": "SmileSlight/minecraft-mob-arena",
-      "number": 14,
-      "title": "ci: validate Fabric builds, catalog and map navigation",
-      "url": "https://github.com/SmileSlight/minecraft-mob-arena/pull/14",
+      "repo": "ProofMesh-org/ProofMesh",
+      "number": 1061,
+      "title": "test(service): 核对模型分级来源与两种节点领取方式",
+      "url": "https://github.com/ProofMesh-org/ProofMesh/pull/1061",
       "state": "open",
-      "updated_at": "2026-12-19T15:01:21Z"
+      "updated_at": "2026-12-21T04:40:16Z"
     },
     {
-      "repo": "SmileSlight/minecraft-mob-arena",
-      "number": 13,
-      "title": "test(perf): add a reproducible multi-room sight benchmark",
-      "url": "https://github.com/SmileSlight/minecraft-mob-arena/pull/13",
+      "repo": "agronholm/apscheduler",
+      "number": 1263,
+      "title": "[3.x] Avoid overflowing the first interval fire time past end_date",
+      "url": "https://github.com/agronholm/apscheduler/pull/1263",
       "state": "open",
-      "updated_at": "2026-12-19T15:01:18Z"
+      "updated_at": "2026-12-21T04:35:13Z"
+    },
+    {
+      "repo": "jlcodes99/cockpit-tools",
+      "number": 3874,
+      "title": "fix(codex): preserve explicit audio size errors during WebSocket preload",
+      "url": "https://github.com/jlcodes99/cockpit-tools/pull/3874",
+      "state": "open",
+      "updated_at": "2026-12-21T03:50:04Z"
+    },
+    {
+      "repo": "jlcodes99/cockpit-tools",
+      "number": 3873,
+      "title": "fix(websocket): honor the disabled plugin service on desktop startup",
+      "url": "https://github.com/jlcodes99/cockpit-tools/pull/3873",
+      "state": "open",
+      "updated_at": "2026-12-21T03:56:43Z"
+    },
+    {
+      "repo": "jlcodes99/cockpit-tools",
+      "number": 3872,
+      "title": "fix(updater): expand release notes within the available dialog height",
+      "url": "https://github.com/jlcodes99/cockpit-tools/pull/3872",
+      "state": "open",
+      "updated_at": "2026-12-21T03:34:14Z"
+    },
+    {
+      "repo": "Goldbach-Proofs/goldbach-web",
+      "number": 307,
+      "title": "fix(desk): require a live root path for generated task reports",
+      "url": "https://github.com/Goldbach-Proofs/goldbach-web/pull/307",
+      "state": "open",
+      "updated_at": "2026-12-21T03:29:12Z"
     }
   ]
 }
