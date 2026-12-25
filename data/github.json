@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-24",
+  "as_of": "2026-12-25",
   "profile": "https://github.com/puzi12138",
   "stars": 6,
   "stats": {
@@ -338,99 +338,99 @@
   "prs": [
     {
       "repo": "Goldbach-Proofs/goldbach-web",
-      "number": 364,
-      "title": "docs: use the standalone CLI in the contribution guide",
-      "url": "https://github.com/Goldbach-Proofs/goldbach-web/pull/364",
-      "state": "closed",
-      "updated_at": "2026-12-24T16:39:03Z"
-    },
-    {
-      "repo": "ProofMesh-org/ProofMesh",
-      "number": 1061,
-      "title": "test(service): 核对模型分级来源与两种节点领取方式",
-      "url": "https://github.com/ProofMesh-org/ProofMesh/pull/1061",
+      "number": 387,
+      "title": "fix(catalogue): hide stale translations while an abstract override is active",
+      "url": "https://github.com/Goldbach-Proofs/goldbach-web/pull/387",
       "state": "merged",
-      "updated_at": "2026-12-23T00:08:05Z"
+      "updated_at": "2026-12-25T04:00:07Z"
     },
     {
-      "repo": "jlcodes99/cockpit-tools",
-      "number": 3872,
-      "title": "fix(updater): expand release notes within the available dialog height",
-      "url": "https://github.com/jlcodes99/cockpit-tools/pull/3872",
-      "state": "closed",
-      "updated_at": "2026-12-22T01:17:41Z"
-    },
-    {
-      "repo": "jlcodes99/cockpit-tools",
-      "number": 3873,
-      "title": "fix(websocket): honor the disabled plugin service on desktop startup",
-      "url": "https://github.com/jlcodes99/cockpit-tools/pull/3873",
-      "state": "closed",
-      "updated_at": "2026-12-22T01:17:38Z"
-    },
-    {
-      "repo": "jlcodes99/cockpit-tools",
-      "number": 3874,
-      "title": "fix(codex): preserve explicit audio size errors during WebSocket preload",
-      "url": "https://github.com/jlcodes99/cockpit-tools/pull/3874",
-      "state": "closed",
-      "updated_at": "2026-12-22T01:17:36Z"
-    },
-    {
-      "repo": "jlcodes99/cockpit-tools",
-      "number": 3876,
-      "title": "fix(updater): offer the Windows portable ZIP without staging an installer",
-      "url": "https://github.com/jlcodes99/cockpit-tools/pull/3876",
-      "state": "closed",
-      "updated_at": "2026-12-22T01:17:34Z"
-    },
-    {
-      "repo": "jlcodes99/cockpit-tools",
-      "number": 3877,
-      "title": "fix(antigravity): distinguish slow agy probes from outdated versions",
-      "url": "https://github.com/jlcodes99/cockpit-tools/pull/3877",
-      "state": "closed",
-      "updated_at": "2026-12-22T01:17:31Z"
-    },
-    {
-      "repo": "ProofMesh-org/ProofMesh-Adapter-Goldbach",
-      "number": 10,
-      "title": "fix(http): cap overflowing Retry-After delta seconds",
-      "url": "https://github.com/ProofMesh-org/ProofMesh-Adapter-Goldbach/pull/10",
+      "repo": "Goldbach-Proofs/goldbach-web",
+      "number": 307,
+      "title": "fix(desk): require a live root path for generated task reports",
+      "url": "https://github.com/Goldbach-Proofs/goldbach-web/pull/307",
       "state": "merged",
-      "updated_at": "2026-12-21T15:09:51Z"
-    },
-    {
-      "repo": "ProofMesh-org/ProofMesh",
-      "number": 1062,
-      "title": "ci: 限定 skeleton-lean 安装 elan 时使用的 Ubuntu 软件源",
-      "url": "https://github.com/ProofMesh-org/ProofMesh/pull/1062",
-      "state": "merged",
-      "updated_at": "2026-12-21T15:05:07Z"
-    },
-    {
-      "repo": "jlcodes99/cockpit-tools",
-      "number": 3782,
-      "title": "feat(codex): optionally skip scheduled wakeups for exhausted accounts",
-      "url": "https://github.com/jlcodes99/cockpit-tools/pull/3782",
-      "state": "merged",
-      "updated_at": "2026-12-21T10:20:45Z"
+      "updated_at": "2026-12-25T04:00:03Z"
     },
     {
       "repo": "Goldbach-Proofs/goldbach-web",
       "number": 430,
       "title": "fix(tasks): keep public battle ratings consistent across the board, detail and list",
       "url": "https://github.com/Goldbach-Proofs/goldbach-web/pull/430",
-      "state": "open",
-      "updated_at": "2026-12-21T04:53:48Z"
+      "state": "merged",
+      "updated_at": "2026-12-25T03:53:12Z"
     },
     {
-      "repo": "agronholm/apscheduler",
-      "number": 1263,
-      "title": "[3.x] Avoid overflowing the first interval fire time past end_date",
-      "url": "https://github.com/agronholm/apscheduler/pull/1263",
-      "state": "open",
-      "updated_at": "2026-12-21T04:35:13Z"
+      "repo": "Goldbach-Proofs/linnik-goldbach-k3-grh-eh",
+      "number": 1,
+      "title": "fix(verification): reject incomplete axiom audits in all Python modes",
+      "url": "https://github.com/Goldbach-Proofs/linnik-goldbach-k3-grh-eh/pull/1",
+      "state": "merged",
+      "updated_at": "2026-12-25T03:48:37Z"
+    },
+    {
+      "repo": "Goldbach-Proofs/goldbach-ci",
+      "number": 172,
+      "title": "fix(cache): serialize Windows shared-cache publications",
+      "url": "https://github.com/Goldbach-Proofs/goldbach-ci/pull/172",
+      "state": "merged",
+      "updated_at": "2026-12-25T03:48:17Z"
+    },
+    {
+      "repo": "Goldbach-Proofs/goldbach-ci",
+      "number": 171,
+      "title": "fix(shadow): preserve termination causes in replay diagnostics",
+      "url": "https://github.com/Goldbach-Proofs/goldbach-ci/pull/171",
+      "state": "merged",
+      "updated_at": "2026-12-25T03:48:01Z"
+    },
+    {
+      "repo": "Goldbach-Proofs/goldbach-ci",
+      "number": 163,
+      "title": "fix(worker): freeze the goal in the declared statement import context",
+      "url": "https://github.com/Goldbach-Proofs/goldbach-ci/pull/163",
+      "state": "merged",
+      "updated_at": "2026-12-25T03:47:41Z"
+    },
+    {
+      "repo": "Goldbach-Proofs/goldbach-proofs-cli",
+      "number": 40,
+      "title": "ci: test the CLI on Windows and Ubuntu with Python 3.10 and 3.12",
+      "url": "https://github.com/Goldbach-Proofs/goldbach-proofs-cli/pull/40",
+      "state": "closed",
+      "updated_at": "2026-12-25T03:46:46Z"
+    },
+    {
+      "repo": "Goldbach-Proofs/goldbach-proofs-cli",
+      "number": 58,
+      "title": "fix(cli): preserve confirmed receipts after failed direct replacements",
+      "url": "https://github.com/Goldbach-Proofs/goldbach-proofs-cli/pull/58",
+      "state": "closed",
+      "updated_at": "2026-12-25T03:43:08Z"
+    },
+    {
+      "repo": "Goldbach-Proofs/goldbach-proofs-cli",
+      "number": 55,
+      "title": "fix(cli): explain task closures using structured Desk reasons",
+      "url": "https://github.com/Goldbach-Proofs/goldbach-proofs-cli/pull/55",
+      "state": "closed",
+      "updated_at": "2026-12-25T03:43:07Z"
+    },
+    {
+      "repo": "Goldbach-Proofs/goldbach-proofs-cli",
+      "number": 50,
+      "title": "fix(cli): explain unusable Desk responses without replaying writes",
+      "url": "https://github.com/Goldbach-Proofs/goldbach-proofs-cli/pull/50",
+      "state": "closed",
+      "updated_at": "2026-12-25T03:42:52Z"
+    },
+    {
+      "repo": "Goldbach-Proofs/goldbach-proofs-cli",
+      "number": 49,
+      "title": "fix(cli): preserve confirmed receipts across failed direct replacements",
+      "url": "https://github.com/Goldbach-Proofs/goldbach-proofs-cli/pull/49",
+      "state": "closed",
+      "updated_at": "2026-12-25T03:42:51Z"
     }
   ]
 }
