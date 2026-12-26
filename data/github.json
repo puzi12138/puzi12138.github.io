@@ -1,18 +1,18 @@
 {
-  "as_of": "2026-12-25",
+  "as_of": "2026-12-26",
   "profile": "https://github.com/puzi12138",
   "stars": 6,
   "stats": {
-    "as_of": "2026-12-24",
-    "contributions": 1287,
-    "current_streak": 0,
+    "as_of": "2026-12-26",
+    "contributions": 1312,
+    "current_streak": 3,
     "longest_streak": 16,
     "prs": 256,
-    "merged_prs": 200,
+    "merged_prs": 207,
     "commits": 513,
     "issues": 31,
-    "streak_start": null,
-    "streak_end": null
+    "streak_start": "2026-12-24",
+    "streak_end": "2026-12-26"
   },
   "projects": [
     {
