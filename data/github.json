@@ -1,18 +1,18 @@
 {
-  "as_of": "2026-12-26",
+  "as_of": "2026-12-29",
   "profile": "https://github.com/puzi12138",
   "stars": 6,
   "stats": {
-    "as_of": "2026-12-26",
-    "contributions": 1312,
-    "current_streak": 3,
+    "as_of": "2026-12-29",
+    "contributions": 1325,
+    "current_streak": 5,
     "longest_streak": 16,
-    "prs": 256,
-    "merged_prs": 207,
+    "prs": 259,
+    "merged_prs": 211,
     "commits": 513,
     "issues": 31,
     "streak_start": "2026-12-24",
-    "streak_end": "2026-12-26"
+    "streak_end": "2026-12-28"
   },
   "projects": [
     {
@@ -337,6 +337,46 @@
   ],
   "prs": [
     {
+      "repo": "jlcodes99/cockpit-tools",
+      "number": 4066,
+      "title": "feat(codex): resume a quota-stopped thread after a verified automatic switch",
+      "url": "https://github.com/jlcodes99/cockpit-tools/pull/4066",
+      "state": "merged",
+      "updated_at": "2026-12-28T14:38:18Z"
+    },
+    {
+      "repo": "baotran01/orca",
+      "number": 1,
+      "title": "fix(perf-notices): sample memory when the disk scan settles",
+      "url": "https://github.com/baotran01/orca/pull/1",
+      "state": "open",
+      "updated_at": "2026-12-28T09:54:56Z"
+    },
+    {
+      "repo": "jlcodes99/cockpit-tools",
+      "number": 4070,
+      "title": "fix(workspace): restore wheel scrolling in Skills and MCP matrices",
+      "url": "https://github.com/jlcodes99/cockpit-tools/pull/4070",
+      "state": "merged",
+      "updated_at": "2026-12-28T03:24:04Z"
+    },
+    {
+      "repo": "actava-ai/lattice",
+      "number": 4,
+      "title": "fix: propagate Go test failures through make test",
+      "url": "https://github.com/actava-ai/lattice/pull/4",
+      "state": "merged",
+      "updated_at": "2026-12-27T21:28:34Z"
+    },
+    {
+      "repo": "actava-ai/lattice",
+      "number": 3,
+      "title": "fix(campaign): preserve minus signs in result headlines and report titles",
+      "url": "https://github.com/actava-ai/lattice/pull/3",
+      "state": "merged",
+      "updated_at": "2026-12-27T21:28:05Z"
+    },
+    {
       "repo": "Goldbach-Proofs/goldbach-web",
       "number": 387,
       "title": "fix(catalogue): hide stale translations while an abstract override is active",
@@ -391,46 +431,6 @@
       "url": "https://github.com/Goldbach-Proofs/goldbach-ci/pull/163",
       "state": "merged",
       "updated_at": "2026-12-25T03:47:41Z"
-    },
-    {
-      "repo": "Goldbach-Proofs/goldbach-proofs-cli",
-      "number": 40,
-      "title": "ci: test the CLI on Windows and Ubuntu with Python 3.10 and 3.12",
-      "url": "https://github.com/Goldbach-Proofs/goldbach-proofs-cli/pull/40",
-      "state": "closed",
-      "updated_at": "2026-12-25T03:46:46Z"
-    },
-    {
-      "repo": "Goldbach-Proofs/goldbach-proofs-cli",
-      "number": 58,
-      "title": "fix(cli): preserve confirmed receipts after failed direct replacements",
-      "url": "https://github.com/Goldbach-Proofs/goldbach-proofs-cli/pull/58",
-      "state": "closed",
-      "updated_at": "2026-12-25T03:43:08Z"
-    },
-    {
-      "repo": "Goldbach-Proofs/goldbach-proofs-cli",
-      "number": 55,
-      "title": "fix(cli): explain task closures using structured Desk reasons",
-      "url": "https://github.com/Goldbach-Proofs/goldbach-proofs-cli/pull/55",
-      "state": "closed",
-      "updated_at": "2026-12-25T03:43:07Z"
-    },
-    {
-      "repo": "Goldbach-Proofs/goldbach-proofs-cli",
-      "number": 50,
-      "title": "fix(cli): explain unusable Desk responses without replaying writes",
-      "url": "https://github.com/Goldbach-Proofs/goldbach-proofs-cli/pull/50",
-      "state": "closed",
-      "updated_at": "2026-12-25T03:42:52Z"
-    },
-    {
-      "repo": "Goldbach-Proofs/goldbach-proofs-cli",
-      "number": 49,
-      "title": "fix(cli): preserve confirmed receipts across failed direct replacements",
-      "url": "https://github.com/Goldbach-Proofs/goldbach-proofs-cli/pull/49",
-      "state": "closed",
-      "updated_at": "2026-12-25T03:42:51Z"
     }
   ]
 }
