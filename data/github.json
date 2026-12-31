@@ -1,18 +1,18 @@
 {
-  "as_of": "2026-12-30",
+  "as_of": "2026-12-31",
   "profile": "https://github.com/puzi12138",
   "stars": 6,
   "stats": {
-    "as_of": "2026-12-29",
-    "contributions": 1325,
-    "current_streak": 5,
+    "as_of": "2026-12-31",
+    "contributions": 1341,
+    "current_streak": 2,
     "longest_streak": 16,
-    "prs": 259,
+    "prs": 260,
     "merged_prs": 211,
     "commits": 513,
-    "issues": 31,
-    "streak_start": "2026-12-24",
-    "streak_end": "2026-12-28"
+    "issues": 32,
+    "streak_start": "2026-12-30",
+    "streak_end": "2026-12-31"
   },
   "projects": [
     {
@@ -342,7 +342,7 @@
       "title": "feat(cli): report scheduled completions by slot in automations show",
       "url": "https://github.com/stablyai/orca/pull/96165",
       "state": "open",
-      "updated_at": "2026-12-30T15:53:15Z"
+      "updated_at": "2026-12-31T04:34:54Z"
     },
     {
       "repo": "jlcodes99/cockpit-tools",
