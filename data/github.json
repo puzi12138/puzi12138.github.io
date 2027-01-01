@@ -1,18 +1,18 @@
 {
-  "as_of": "2026-12-31",
+  "as_of": "2027-01-01",
   "profile": "https://github.com/puzi12138",
   "stars": 6,
   "stats": {
-    "as_of": "2026-12-31",
-    "contributions": 1341,
-    "current_streak": 2,
+    "as_of": "2027-01-01",
+    "contributions": 1360,
+    "current_streak": 3,
     "longest_streak": 16,
-    "prs": 260,
-    "merged_prs": 211,
+    "prs": 264,
+    "merged_prs": 214,
     "commits": 513,
     "issues": 32,
     "streak_start": "2026-12-30",
-    "streak_end": "2026-12-31"
+    "streak_end": "2027-01-01"
   },
   "projects": [
     {
@@ -337,6 +337,38 @@
   ],
   "prs": [
     {
+      "repo": "jlcodes99/cockpit-tools",
+      "number": 4262,
+      "title": "fix(codex): start the desktop switch timer at the first account change",
+      "url": "https://github.com/jlcodes99/cockpit-tools/pull/4262",
+      "state": "merged",
+      "updated_at": "2027-01-01T16:30:25Z"
+    },
+    {
+      "repo": "jlcodes99/cockpit-tools",
+      "number": 4264,
+      "title": "fix(proxy): distinguish Codex logins and simplify single-node assignments",
+      "url": "https://github.com/jlcodes99/cockpit-tools/pull/4264",
+      "state": "merged",
+      "updated_at": "2027-01-01T16:30:25Z"
+    },
+    {
+      "repo": "jlcodes99/cockpit-tools",
+      "number": 4263,
+      "title": "fix(proxy): identify the stage and budget of engine timeouts",
+      "url": "https://github.com/jlcodes99/cockpit-tools/pull/4263",
+      "state": "merged",
+      "updated_at": "2027-01-01T16:30:25Z"
+    },
+    {
+      "repo": "Goldbach-Proofs/goldbach-web",
+      "number": 611,
+      "title": "test(legacy): prepare cut replays against the separate CI checkout",
+      "url": "https://github.com/Goldbach-Proofs/goldbach-web/pull/611",
+      "state": "open",
+      "updated_at": "2027-01-01T09:19:30Z"
+    },
+    {
       "repo": "stablyai/orca",
       "number": 96165,
       "title": "feat(cli): report scheduled completions by slot in automations show",
@@ -399,38 +431,6 @@
       "url": "https://github.com/Goldbach-Proofs/goldbach-web/pull/307",
       "state": "merged",
       "updated_at": "2026-12-25T04:00:03Z"
-    },
-    {
-      "repo": "Goldbach-Proofs/goldbach-web",
-      "number": 430,
-      "title": "fix(tasks): keep public battle ratings consistent across the board, detail and list",
-      "url": "https://github.com/Goldbach-Proofs/goldbach-web/pull/430",
-      "state": "merged",
-      "updated_at": "2026-12-25T03:53:12Z"
-    },
-    {
-      "repo": "Goldbach-Proofs/linnik-goldbach-k3-grh-eh",
-      "number": 1,
-      "title": "fix(verification): reject incomplete axiom audits in all Python modes",
-      "url": "https://github.com/Goldbach-Proofs/linnik-goldbach-k3-grh-eh/pull/1",
-      "state": "merged",
-      "updated_at": "2026-12-25T03:48:37Z"
-    },
-    {
-      "repo": "Goldbach-Proofs/goldbach-ci",
-      "number": 172,
-      "title": "fix(cache): serialize Windows shared-cache publications",
-      "url": "https://github.com/Goldbach-Proofs/goldbach-ci/pull/172",
-      "state": "merged",
-      "updated_at": "2026-12-25T03:48:17Z"
-    },
-    {
-      "repo": "Goldbach-Proofs/goldbach-ci",
-      "number": 171,
-      "title": "fix(shadow): preserve termination causes in replay diagnostics",
-      "url": "https://github.com/Goldbach-Proofs/goldbach-ci/pull/171",
-      "state": "merged",
-      "updated_at": "2026-12-25T03:48:01Z"
     }
   ]
 }
